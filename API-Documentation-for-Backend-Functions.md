@@ -1,5 +1,3 @@
-# API-Documentation for Backend Functions
-
 1. [ Create Applicant. ](#createApplicant)
 <br>
 <br>
