@@ -156,7 +156,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 
 **Description** : Method to get all applications.
 
-**URL** : `/api/admin/applications/{applicationStatus}`
+**URL** : `/api/admin/applications?excludeStatus=applicationStatus`
 
 **Method** : `GET`
 
@@ -173,7 +173,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 
 | Name           | Description | Required | Note | Example |
 | -------------- | ----------- | -------- | ---- | ------- |
-| applicationStatus | Status-filter for the applications. | No | ApplicationStatus only consists of numerical values. | 2 |
+| excludeStatus  | Status-filter for the applications. The given status will be excluded (e.g. status "Archived") | No | ApplicationStatus only consists of numerical values. | 2 |
 
 <br>
 
