@@ -38,7 +38,7 @@
 **Authorization required** : Yes (Object containing username and password in Authorization field in HTTPS header)
 ```json
 {
-    "username": "[valid email address]",
+    "username": "[valid username]",
     "password": "[password in plain text]"
 }
 ```
