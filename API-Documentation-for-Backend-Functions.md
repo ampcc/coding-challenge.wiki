@@ -2,8 +2,8 @@
 1. [ Login ](#adminLogin)
 2. [ Create Application ](#createApplication)
 3. [ Edit Application ](#editApplication)
-4. [ Get Applications ](#getApplications)
-5. [ Get Application ](#getApplication)
+4. [ Get Application ](#getApplication)
+5. [ Get Applications ](#getApplications)
 
 <br>
 <br>
