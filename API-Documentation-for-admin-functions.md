@@ -5,20 +5,21 @@
 [ Application Functions ](#applicationFunctions)
 
 2. [ Get Application ](#getApplication)
-3. [ Get Applications ](#getApplications)
-4. [ Create Application ](#createApplication)
-5. [ Edit Application ](#editApplication)
-6. [ Delete Application ](#deleteApplication)
-7. [ Get Result ](#getResult)
+3. [ Get Current Applications ](#getApplications)
+4. [ Get Archived Applications ](#getApplications)
+5. [ Create Application ](#createApplication)
+6. [ Edit Application ](#editApplication)
+7. [ Delete Application ](#deleteApplication)
+8. [ Get Result ](#getResult)
 <br>
 
 [ Challenge Functions ](#challengeFunctions)
 
-8. [ Get Challenge ](#getChallenge)
-9. [ Get Challenges ](#getChallenges)
-10. [ Create Challenge](#createChallenge)
-11. [ Edit Challenge ](#editChallenge)
-12. [ Delete Challenge](#deleteChallenge)
+9. [ Get Challenge ](#getChallenge)
+10. [ Get Challenges ](#getChallenges)
+11. [ Create Challenge](#createChallenge)
+12. [ Edit Challenge ](#editChallenge)
+13. [ Delete Challenge](#deleteChallenge)
 
 <br>
 <br>
@@ -151,12 +152,12 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 <br>
 <br>
 
-<a name="getApplications"></a>
-## 3. Get Applications
+<a name="getActiveApplications"></a>
+## 3. Get Active Applications
 
-**Description** : Method to get all applications.
+**Description** : Method to get current applications.
 
-**URL** : `/api/admin/applications?excludeStatus=applicationStatus`
+**URL** : `/api/admin/applications?applicationStatus=applicationStatus`
 
 **Method** : `GET`
 
@@ -171,9 +172,9 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 
 Note: Parameters that are not required can be skipped. If so, the specific parameter must not occur in the passed path!
 
-| Name           | Description | Required | Note | Example |
-| -------------- | ----------- | -------- | ---- | ------- |
-| excludeStatus  | Status-filter for the applications. The given status will be excluded (e.g. status "Archived") | No | ApplicationStatus only consists of numerical values. | 2 |
+| Name              | Description | Required | Note | Example |
+| ----------------- | ----------- | -------- | ---- | ------- |
+| applicationStatus | Status-filter for the applications. Only requests matching the given status will be returned (e.g. status "In Review") | No | ApplicationStatus only consists of numerical values. | 2 |
 
 <br>
 
@@ -229,8 +230,77 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 <br>
 <br>
 
+<a name="getArchivedApplications"></a>
+## 4. Get Archived Applications
+
+**Description** : Method to get all archived applications.
+
+**URL** : `/api/admin/archivedApplications`
+
+**Method** : `GET`
+
+**Authorization required** : Yes (Object containing admin-token in Authorization field in HTTP header)
+```json
+{
+    "admin-token": "[valid admin-token]",
+}
+```
+<br>
+
+### Success Response
+
+**Code** : `200 OK`
+
+**Content** : The API returns an array of application objects.
+
+**Example** : 
+```json
+{
+    "applications" : [
+        {
+            "applicationId" : "1F2g591A",
+            "applicationKey" : "ea2c7f381b5f6a805cfa1b1a68ab9724e94ed819",
+            "passphrase" : "a4Xz!5T%",
+            "challengeId" : 3,
+            "operatingSystem" : "MacOS 13.0.1" 
+            "programmingLanguage" : "Python"
+            "expiry" : "Sun Dec 31 2023 23:59:00 GMT+0100 (Mitteleuropäische Normalzeit)",
+            "submission" : "Thu Dec 28 2023 11:23:22 GMT+0100 (Mitteleuropäische Normalzeit)",
+            "githubRepo" : "https://github.com/ampcc/application1F2g591A_coding-challenge3",
+            "status" : 4
+        },
+        {
+            "applicationId" : "d3aFg5b8"
+            "applicationKey" : "9d8014b02a83a56bc2bcfc13423c6c33418bd2a9"
+            "passphrase" : "f5!h/yg!"
+            "challengeId" : 1,
+            "operatingSystem" : "Windows 11 22H2" 
+            "programmingLanguage" : "JavaScript"
+            "expiry" : "Wed Dec 06 2023 23:59:00 GMT+0100 (Mitteleuropäische Normalzeit)",
+            "submission" : "Tue Dec 05 2023 09:11:45 GMT+0100 (Mitteleuropäische Normalzeit)",
+            "githubRepo" : "https://github.com/ampcc/applicationd3aFg5b8_coding-challenge1",
+            "status" : 4
+        }
+    ]
+}
+```
+
+<br>
+
+### Error Responses
+
+`403 Forbidden` : The requestor does not have the required rights to access the ressource.
+
+`404 Not Found` : The requested ressource can not be located. 
+
+`500 Internal Server Error` : The server can't process the request due to an internal error.
+
+<br>
+<br>
+<br>
+
 <a name="createApplication"></a>
-## 4. Create Application
+## 5. Create Application
 
 **Description** : Method to create one application.
 
@@ -301,7 +371,7 @@ The following object should be passed in the HTTP-Body:
 <br>
 
 <a name="editApplication"></a>
-## 5. Edit Application
+## 6. Edit Application
 
 **Description** : Method to edit one application.
 
@@ -380,7 +450,7 @@ The following object should be passed in the HTTP-Body:
 <br>
 
 <a name="deleteApplication"></a>
-## 6. Delete Application
+## 7. Delete Application
 
 **Description** : Method to delete an application object.
 
@@ -433,7 +503,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 <br>
 
 <a name="getResult"></a>
-## 7. Get Result
+## 8. Get Result
 
 **Description** : Method to the result of the code-exectution of one coding-challenge.
 
@@ -492,7 +562,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 # Challenge Functions
 
 <a name="getChallenge"></a>
-## 8. Get Challenge
+## 9. Get Challenge
 
 **Description** : Method to get one challenge object.
 
@@ -549,7 +619,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 <br>
 
 <a name="getChallenges"></a>
-## 9. Get Challenges
+## 10. Get Challenges
 
 **Description** : Method to get all challenge objects.
 
@@ -628,7 +698,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 <br>
 
 <a name="createChallenge"></a>
-## 10. Create Challenge
+## 11. Create Challenge
 
 **Description** : Method to create a challenge object.
 
@@ -697,7 +767,7 @@ The following object should be passed in the HTTP-Body:
 <br>
 
 <a name="editChallenge"></a>
-## 11. Edit Challenge
+## 12. Edit Challenge
 
 **Description** : Method to edit a challenge object.
 
@@ -764,7 +834,7 @@ The following object should be passed in the HTTP-Body:
 <br>
 
 <a name="deleteChallenge"></a>
-## 12. Delete Challenge
+## 13. Delete Challenge
 
 **Description** : Method to delete a challenge object.
 
