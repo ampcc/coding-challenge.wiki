@@ -156,7 +156,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 
 **Description** : Method to get all applications.
 
-**URL** : `/api/admin/applications?applicationStatus=applicationStatus`
+**URL** : `/api/admin/applications/{applicationStatus}`
 
 **Method** : `GET`
 
