@@ -1,5 +1,5 @@
 [ Admin Functions ](#adminFunctions)
-1. [ Admin Login ](#adminLogin)
+1. [ Login ](#adminLogin)
 2. [ Create Application ](#createApplication)
 3. [ Edit Application ](#editApplication)
 4. [ Get Applications ](#getApplications)
@@ -12,7 +12,7 @@
 # Admin Functions
 
 <a name="adminLogin"></a>
-## 1. Admin Login
+## 1. Login
 
 **Description** : Method to authenticate admin-credentials.
 
