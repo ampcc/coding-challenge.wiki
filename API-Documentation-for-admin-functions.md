@@ -5,8 +5,8 @@
 [ Application Functions ](#applicationFunctions)
 
 2. [ Get Application ](#getApplication)
-3. [ Get Current Applications ](#getApplications)
-4. [ Get Archived Applications ](#getApplications)
+3. [ Get Current Applications ](#getActiveApplications)
+4. [ Get Archived Applications ](#getArchivedApplications)
 5. [ Create Application ](#createApplication)
 6. [ Edit Application ](#editApplication)
 7. [ Delete Application ](#deleteApplication)
