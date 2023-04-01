@@ -5,7 +5,7 @@
 [ Application Functions ](#applicationFunctions)
 
 2. [ Get Application ](#getApplication)
-3. [ Get Current Applications ](#getActiveApplications)
+3. [ Get Current Applications ](#getCurrentApplications)
 4. [ Get Archived Applications ](#getArchivedApplications)
 5. [ Create Application ](#createApplication)
 6. [ Edit Application ](#editApplication)
@@ -152,8 +152,8 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 <br>
 <br>
 
-<a name="getActiveApplications"></a>
-## 3. Get Active Applications
+<a name="getCurrentApplications"></a>
+## 3. Get Current Applications
 
 **Description** : Method to get current applications.
 
