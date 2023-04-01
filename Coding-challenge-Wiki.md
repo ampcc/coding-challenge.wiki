@@ -1,5 +1,3 @@
-# Welcome to the coding-challenge wiki!
-
 You can find various documentations and tutorials for front- and backend functionalities.
 
 <br>
