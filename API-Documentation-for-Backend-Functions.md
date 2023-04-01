@@ -1,21 +1,30 @@
-[ Admin Functions ](#adminFunctions)
+[ Account Functions ](#accountFunctions)
 1. [ Login ](#adminLogin)
-2. [ Create Application ](#createApplication)
-3. [ Edit Application ](#editApplication)
-4. [ Get Application ](#getApplication)
-5. [ Get Applications ](#getApplications)
-6. [ Get Result ](#getResult)
-7. [ Get Challenge ](#getChallenge)
-8. [ Get Challenges ](#getChallenges)
-9. [ Edit Challenge ](#editChallenge)
+<br>
+
+[ Application Functions ](#applicationFunctions)
+
+2. [ Get Application ](#getApplication)
+3. [ Get Applications ](#getApplications)
+4. [ Create Application ](#createApplication)
+5. [ Edit Application ](#editApplication)
+6. [ Delete Application ](#deleteApplication)
+7. [ Get Result ](#getResult)
+<br>
+
+[ Challenge Functions ](#challengeFunctions)
+
+8. [ Get Challenge ](#getChallenge)
+9. [ Get Challenges ](#getChallenges)
 10. [ Create Challenge](#createChallenge)
-11. [ Delete Challenge](#deleteChallenge)
+11. [ Edit Challenge ](#editChallenge)
+12. [ Delete Challenge](#deleteChallenge)
 
 <br>
 <br>
 
-<a name="adminFunctions"></a>
-# Admin Functions
+<a name="accountFunctions"></a>
+# Account Functions
 
 <a name="adminLogin"></a>
 ## 1. Login
@@ -33,6 +42,16 @@
     "password": "[password in plain text]"
 }
 ```
+
+**Parameters**
+
+Note: Parameters that are not required can be skipped. If so, the specific parameter must not occur in the passed object!
+
+| Name           | Description | Required | Note | Example |
+| -------------- | ----------- | -------- | ---- | ------- |
+| username  | The username of the admin. | Yes |  | admin |
+| password | The password of the admin. | Yes |  | 4F4ayF$1A!& |
+
 <br>
 
 ### Success Response
@@ -62,130 +81,14 @@
 <br>
 <br>
 
-<a name="createApplication"></a>
-## 2. Create Application
-
-**Description** : Method to create one application.
-
-**URL** : `/api/admin/createApplication`
-
-**Method** : `POST`
-
-**Authorization required** : Yes (Admin-Token in Authorization field in HTTP header)
-
-**Parameters** :
-The following object should be passed in the HTTP-Body:
-```json
-{
-    "application" : {
-        "applicationId" : "[applicationId]",
-        "applicantEmail" : "[applicantEmail]",
-        "challengeId" : "[challengeId]",
-        "days" : "[days]"    
-    }
-}
-```
-| Name           | Description | Required | Note | Example |
-| -------------- | ----------- | -------- | ---- | ------- |
-| applicationId  | The ID of the application. | Yes | ApplicationId is bound to each single application. It is possible to have multiple applicationIds for one applicant.<br>If the applicationId already exists, a new (random) applicationId is choosen. | 1F2g591A |
-| applicantEmail | The email adress that is used for the specific application. | Yes |  | applicant@gmail.com |
-| challengeId    | The ID of the single challenge. | No | ChallengeId only consists of numerical values.<br>Default: random | 4 |
-| days           | The maximum number of days that can be taken to complete the coding-challenge. | No | Always rounds up to 23:59 on the last specified day.<br>Default: 3 | 5 |
-
-<br>
-
-### Success Response
-
-**Code** : `200 OK`
-
-**Content** : The API returns an authentication object.
-
-**Example** : 
-```json
-{
-    "account": {
-        "applicationId": "1F2g591A",
-        "passphrase": "a4Xz!5T%",
-        "applicationKey": "ea2c7f381b5f6a805cfa1b1a68ab9724e94ed819"
-    }
-}
-```
-
-<br>
-
-### Error Responses
-
-`403 Forbidden` : The requestor does not have the required rights to access the ressource.
-
-`404 Not Found` : The requested ressource can not be located. 
-
-`500 Internal Server Error` : The server can't process the request due to an internal error.
-
-<br>
 <br>
 <br>
 
-<a name="editApplication"></a>
-## 3. Edit Application
-
-**Description** : Method to edit one application.
-
-**URL** : `/api/admin/editApplication?applicationId=applicationId&applicationStatus=applicationStatus&challengeId=challengeId&extendDays=extendDays`
-
-**Method** : `PUT`
-
-**Authorization required** : Yes (Admin-Token in Authorization field in HTTP header)
-
-**Parameters** :
-| Name           | Description | Required | Note | Example |
-| -------------- | ----------- | -------- | ---- | ------- |
-| applicationId  | The ID of the application to edit. | Yes | ApplicationId is bound to each single application. It is possible to have multiple applicationIds for one applicant. | 1F2g591A |
-| applicationStatus | The current status of the application. | No | ApplicationStatus only consists of numerical values. | 2 |
-| challengeId    | The ID of the single challenge. | No | ChallengeId only consists of numerical values. | 4 |
-| extendDays     | Additional number of days that the applicant gets to complete the challenge. | No | Always rounds up to 23:59 on the last specified day. | 5 |
-
-<br>
-
-### Success Response
-
-**Code** : `200 OK`
-
-**Content** : The API returns an application object.
-
-**Example** : 
-```json
-{
-    "application": {
-        "applicationId" : "1F2g591A",
-        "applicationKey" : "ea2c7f381b5f6a805cfa1b1a68ab9724e94ed819",
-        "passphrase" : "a4Xz!5T%",
-        "challengeId" : 3,
-        "operatingSystem" : "MacOS 13.0.1" 
-        "programmingLanguage" : "Python"
-        "expiry" : "Sun Dec 31 2023 23:59:00 GMT+0100 (Mitteleuropäische Normalzeit)",
-        "submission" : "Thu Dec 28 2023 11:23:22 GMT+0100 (Mitteleuropäische Normalzeit)",
-        "githubRepo" : "https://github.com/ampcc/application1F2g591A_coding-challenge3",
-        "status" : 2
-    }
-}
-```
-
-<br>
-
-### Error Responses
-
-`403 Forbidden` : The requestor does not have the required rights to access the ressource.
-
-`404 Not Found` : The requested ressource can not be located. 
-
-`500 Internal Server Error` : The server can't process the request due to an internal error.
-
-<br>
-<br>
-<br>
+<a name="applicationFunctions"></a>
+# Application Functions
 
 <a name="getApplication"></a>
-## 4. Get Application
+## 2. Get Application
 
 **Description** : Method to get one application.
 
@@ -193,9 +96,17 @@ The following object should be passed in the HTTP-Body:
 
 **Method** : `GET`
 
-**Authorization required** : Yes (Admin-Token in Authorization field in HTTP header)
+**Authorization required** : Yes (Object containing admin-token in Authorization field in HTTP header)
+```json
+{
+    "admin-token": "[valid admin-token]",
+}
+```
 
 **Parameters** :
+
+Note: Parameters that are not required can be skipped. If so, the specific parameter must not occur in the passed path!
+
 | Name           | Description | Required | Note | Example |
 | -------------- | ----------- | -------- | ---- | ------- |
 | applicationId  | The ID of the application to edit. | Yes | ApplicationId is bound to each single application. It is possible to have multiple applicationIds for one applicant. | 1F2g591A |
@@ -241,7 +152,7 @@ The following object should be passed in the HTTP-Body:
 <br>
 
 <a name="getApplications"></a>
-## 5. Get Applications
+## 3. Get Applications
 
 **Description** : Method to get all applications.
 
@@ -249,9 +160,17 @@ The following object should be passed in the HTTP-Body:
 
 **Method** : `GET`
 
-**Authorization required** : Yes (Admin-Token in Authorization field in HTTP header)
+**Authorization required** : Yes (Object containing admin-token in Authorization field in HTTP header)
+```json
+{
+    "admin-token": "[valid admin-token]",
+}
+```
 
 **Parameters** :
+
+Note: Parameters that are not required can be skipped. If so, the specific parameter must not occur in the passed path!
+
 | Name           | Description | Required | Note | Example |
 | -------------- | ----------- | -------- | ---- | ------- |
 | applicationStatus | Status-filter for the applications. | No | ApplicationStatus only consists of numerical values. | 2 |
@@ -310,18 +229,229 @@ The following object should be passed in the HTTP-Body:
 <br>
 <br>
 
+<a name="createApplication"></a>
+## 4. Create Application
+
+**Description** : Method to create one application.
+
+**URL** : `/api/admin/createApplication`
+
+**Method** : `POST`
+
+**Authorization required** : Yes (Object containing admin-token in Authorization field in HTTP header)
+```json
+{
+    "admin-token": "[valid admin-token]",
+}
+```
+
+**Parameters** :
+
+Note: Parameters that are not required can be skipped. If so, the specific parameter must not occur in the passed object!
+
+The following object should be passed in the HTTP-Body:
+```json
+{
+    "application" : {
+        "applicationId" : "[applicationId]",
+        "applicantEmail" : "[applicantEmail]",
+        "challengeId" : "[challengeId]",
+        "days" : "[days]"    
+    }
+}
+```
+| Name           | Description | Required | Note | Example |
+| -------------- | ----------- | -------- | ---- | ------- |
+| applicationId  | The ID of the application. | Yes | ApplicationId is bound to each single application. It is possible to have multiple applicationIds for one applicant.<br>If the applicationId already exists, a new (random) applicationId is choosen. | 1F2g591A |
+| applicantEmail | The email adress that is used for the specific application. | Yes |  | applicant@gmail.com |
+| challengeId    | The ID of the single challenge. | No | ChallengeId only consists of numerical values.<br>Default: random | 4 |
+| days           | The maximum number of days that can be taken to complete the coding-challenge. | No | Always rounds up to 23:59 on the last specified day.<br>Default: 3 | 5 |
+
+<br>
+
+### Success Response
+
+**Code** : `200 OK`
+
+**Content** : The API returns an authentication object.
+
+**Example** : 
+```json
+{
+    "authentication": {
+        "applicationId": "1F2g591A",
+        "passphrase": "a4Xz!5T%",
+        "applicationKey": "ea2c7f381b5f6a805cfa1b1a68ab9724e94ed819"
+    }
+}
+```
+
+<br>
+
+### Error Responses
+
+`403 Forbidden` : The requestor does not have the required rights to access the ressource.
+
+`404 Not Found` : The requested ressource can not be located. 
+
+`500 Internal Server Error` : The server can't process the request due to an internal error.
+
+<br>
+<br>
+<br>
+
+<a name="editApplication"></a>
+## 5. Edit Application
+
+**Description** : Method to edit one application.
+
+**URL** : `/api/admin/editApplication/{applicationId}`
+
+**Method** : `PUT`
+
+**Authorization required** : Yes (Object containing admin-token in Authorization field in HTTP header)
+```json
+{
+    "admin-token": "[valid admin-token]",
+}
+```
+
+**Parameters** :
+
+Note: Parameters that are not required can be skipped. If so, the specific parameter must not occur in the passed object!
+
+The following object should be passed in the HTTP-Body:
+```json
+{
+    "application" : {
+        "applicationStatus" : "[applicationStatus]",
+        "applicantEmail" : "[applicantEmail]",
+        "challengeId" : "[challengeId]",
+        "extendDays" : "[extendDays]"    
+    }
+}
+```
+| Name           | Description | Required | Note | Example |
+| -------------- | ----------- | -------- | ---- | ------- |
+| applicationId  | The ID of the application to edit. | Yes | ApplicationId is bound to each single application. It is possible to have multiple applicationIds for one applicant. | 1F2g591A |
+| applicationStatus | The current status of the application. | No | ApplicationStatus only consists of numerical values. | 2 |
+| applicantEmail | The email adress that is used for the specific application. | No |  | applicant@gmail.com |
+| challengeId    | The ID of the single challenge. | No | ChallengeId only consists of numerical values. | 4 |
+| extendDays     | Additional number of days that the applicant gets to complete the challenge. | No | Always rounds up to 23:59 on the last specified day. | 5 |
+
+<br>
+
+### Success Response
+
+**Code** : `200 OK`
+
+**Content** : The API returns an application object.
+
+**Example** : 
+```json
+{
+    "application": {
+        "applicationId" : "1F2g591A",
+        "applicationKey" : "ea2c7f381b5f6a805cfa1b1a68ab9724e94ed819",
+        "passphrase" : "a4Xz!5T%",
+        "challengeId" : 3,
+        "operatingSystem" : "MacOS 13.0.1" 
+        "programmingLanguage" : "Python"
+        "expiry" : "Sun Dec 31 2023 23:59:00 GMT+0100 (Mitteleuropäische Normalzeit)",
+        "submission" : "Thu Dec 28 2023 11:23:22 GMT+0100 (Mitteleuropäische Normalzeit)",
+        "githubRepo" : "https://github.com/ampcc/application1F2g591A_coding-challenge3",
+        "status" : 2
+    }
+}
+```
+
+<br>
+
+### Error Responses
+
+`403 Forbidden` : The requestor does not have the required rights to access the ressource.
+
+`404 Not Found` : The requested ressource can not be located. 
+
+`500 Internal Server Error` : The server can't process the request due to an internal error.
+
+<br>
+<br>
+<br>
+
+<a name="deleteApplication"></a>
+## 6. Delete Application
+
+**Description** : Method to delete an application object.
+
+**URL** : `/api/admin/deleteApplication/{applicationId}`
+
+**Method** : `DELETE`
+
+**Authorization required** : Yes (Object containing admin-token in Authorization field in HTTP header)
+```json
+{
+    "admin-token": "[valid admin-token]",
+}
+```
+
+**Parameters** :
+
+Note: Parameters that are not required can be skipped. If so, the specific parameter must not occur in the passed path!
+
+| Name             | Description | Required | Note | Example |
+| ---------------- | ----------- | -------- | ---- | ------- |
+| applicationId  | The ID of the application to edit. | Yes | ApplicationId is bound to each single application. It is possible to have multiple applicationIds for one applicant. | 1F2g591A |
+
+<br>
+
+### Success Response
+
+**Code** : `200 OK`
+
+**Content** : The API returns a success object.
+
+**Example** :
+```json
+{
+    "success":"true"
+}
+```
+
+<br>
+
+### Error Responses
+
+`403 Forbidden` : The requestor does not have the required rights to access the ressource.
+
+`404 Not Found` : The requested ressource can not be located. 
+
+`500 Internal Server Error` : The server can't process the request due to an internal error.
+
+<br>
+<br>
+<br>
+
 <a name="getResult"></a>
-## 6. Get Result
+## 7. Get Result
 
 **Description** : Method to the result of the code-exectution of one coding-challenge.
 
-**URL** : `/api/admin/applications/{applicationId}/result`
+**URL** : `/api/admin/applications/results/{applicationId}`
 
 **Method** : `GET`
 
-**Authorization required** : Yes (Admin-Token in Authorization field in HTTP header)
+**Authorization required** : Yes (Object containing admin-token in Authorization field in HTTP header)
+```json
+{
+    "admin-token": "[valid admin-token]",
+}
+```
 
 **Parameters** :
+
+Note: Parameters that are not required can be skipped. If so, the specific parameter must not occur in the passed path!
+
 | Name           | Description | Required | Note | Example |
 | -------------- | ----------- | -------- | ---- | ------- |
 | applicationId  | The ID of the application to edit. | Yes | ApplicationId is bound to each single application. It is possible to have multiple applicationIds for one applicant. | 1F2g591A |
@@ -355,8 +485,14 @@ The following object should be passed in the HTTP-Body:
 <br>
 <br>
 
+<br>
+<br>
+
+<a name="challengeFunctions"></a>
+# Challenge Functions
+
 <a name="getChallenge"></a>
-## 7. Get Challenge
+## 8. Get Challenge
 
 **Description** : Method to get one challenge object.
 
@@ -364,9 +500,17 @@ The following object should be passed in the HTTP-Body:
 
 **Method** : `GET`
 
-**Authorization required** : Yes (Admin-Token in Authorization field in HTTP header)
+**Authorization required** : Yes (Object containing admin-token in Authorization field in HTTP header)
+```json
+{
+    "admin-token": "[valid admin-token]",
+}
+```
 
 **Parameters** :
+
+Note: Parameters that are not required can be skipped. If so, the specific parameter must not occur in the passed path!
+
 | Name           | Description | Required | Note | Example |
 | -------------- | ----------- | -------- | ---- | ------- |
 | challengeId    | The ID of the single challenge. | Yes | ChallengeId only consists of numerical values. | 4 |
@@ -405,7 +549,7 @@ The following object should be passed in the HTTP-Body:
 <br>
 
 <a name="getChallenges"></a>
-## 8. Get Challenges
+## 9. Get Challenges
 
 **Description** : Method to get all challenge objects.
 
@@ -413,9 +557,16 @@ The following object should be passed in the HTTP-Body:
 
 **Method** : `GET`
 
-**Authorization required** : Yes (Admin-Token in Authorization field in HTTP header)
+**Authorization required** : Yes (Object containing admin-token in Authorization field in HTTP header)
+```json
+{
+    "admin-token": "[valid admin-token]",
+}
+```
 
 **Parameters** :
+
+Note: Parameters that are not required can be skipped. If so, the specific parameter must not occur in the passed object / path!
 
 | Name           | Description | Required | Note | Example |
 | -------------- | ----------- | -------- | ---- | ------- |
@@ -476,78 +627,25 @@ The following object should be passed in the HTTP-Body:
 <br>
 <br>
 
-<a name="editChallenge"></a>
-## 9. Edit Challenge
-
-**Description** : Method to edit a challenge object.
-
-**URL** : `/api/admin/challenges/{challengeId}`
-
-**Method** : `PUT`
-
-**Authorization required** : Yes (Admin-Token in Authorization field in HTTP header)
-
-**Parameters** :
-
-The following object should be passed in the HTTP-Body:
-```json
-{
-    "challenge" : {
-        "challengeHeading" : "[challengeHeading]",
-        "challengeText" : "[challengeText]"    
-    }
-}
-```
-| Name             | Description | Required | Note | Example |
-| ---------------- | ----------- | -------- | ---- | ------- |
-| challengeHeading | The heading of the single challenge. | Yes | | "Binarysearch" |
-| challengeText    | The description-text of the single challenge. | Yes |  | "Implement the binary-search-algorithm ..." |
-
-<br>
-
-### Success Response
-
-**Code** : `200 OK`
-
-**Content** : The API returns the updated challenge-object.
-
-**Example** :
-```json
-{
-    "challenge" : {
-        "challengeId" : "4",
-        "challengeHeading" : "Binarysearch",
-        "challengeText" : "Implement the binary-search-algorithm ..."
-    }
-}
-```
-
-<br>
-
-### Error Responses
-
-`403 Forbidden` : The requestor does not have the required rights to access the ressource.
-
-`404 Not Found` : The requested ressource can not be located. 
-
-`500 Internal Server Error` : The server can't process the request due to an internal error.
-
-<br>
-<br>
-<br>
-
 <a name="createChallenge"></a>
 ## 10. Create Challenge
 
 **Description** : Method to create a challenge object.
 
-**URL** : `/api/admin/challenges/createChallenge`
+**URL** : `/api/admin/createChallenge`
 
 **Method** : `POST`
 
-**Authorization required** : Yes (Admin-Token in Authorization field in HTTP header)
+**Authorization required** : Yes (Object containing admin-token in Authorization field in HTTP header)
+```json
+{
+    "admin-token": "[valid admin-token]",
+}
+```
 
 **Parameters** :
+
+Note: Parameters that are not required can be skipped. If so, the specific parameter must not occur in the passed object!
 
 The following object should be passed in the HTTP-Body:
 ```json
@@ -598,18 +696,92 @@ The following object should be passed in the HTTP-Body:
 <br>
 <br>
 
+<a name="editChallenge"></a>
+## 11. Edit Challenge
+
+**Description** : Method to edit a challenge object.
+
+**URL** : `/api/admin/editChallenge/{challengeId}`
+
+**Method** : `PUT`
+
+**Authorization required** : Yes (Object containing admin-token in Authorization field in HTTP header)
+```json
+{
+    "admin-token": "[valid admin-token]",
+}
+```
+
+**Parameters** :
+
+Note: Parameters that are not required can be skipped. If so, the specific parameter must not occur in the passed path!
+
+The following object should be passed in the HTTP-Body:
+```json
+{
+    "challenge" : {
+        "challengeHeading" : "[challengeHeading]",
+        "challengeText" : "[challengeText]"    
+    }
+}
+```
+| Name             | Description | Required | Note | Example |
+| ---------------- | ----------- | -------- | ---- | ------- |
+| challengeHeading | The heading of the single challenge. | No | | "Binarysearch" |
+| challengeText    | The description-text of the single challenge. | No |  | "Implement the binary-search-algorithm ..." |
+
+<br>
+
+### Success Response
+
+**Code** : `200 OK`
+
+**Content** : The API returns the updated challenge-object.
+
+**Example** :
+```json
+{
+    "challenge" : {
+        "challengeId" : "4",
+        "challengeHeading" : "Binarysearch",
+        "challengeText" : "Implement the binary-search-algorithm ..."
+    }
+}
+```
+
+<br>
+
+### Error Responses
+
+`403 Forbidden` : The requestor does not have the required rights to access the ressource.
+
+`404 Not Found` : The requested ressource can not be located. 
+
+`500 Internal Server Error` : The server can't process the request due to an internal error.
+
+<br>
+<br>
+<br>
+
 <a name="deleteChallenge"></a>
-## 11. Delete Challenge
+## 12. Delete Challenge
 
 **Description** : Method to delete a challenge object.
 
-**URL** : `/api/admin/challenges/deleteChallenge/{challengeId}`
+**URL** : `/api/admin/deleteChallenge/{challengeId}`
 
 **Method** : `DELETE`
 
-**Authorization required** : Yes (Admin-Token in Authorization field in HTTP header)
+**Authorization required** : Yes (Object containing admin-token in Authorization field in HTTP header)
+```json
+{
+    "admin-token": "[valid admin-token]",
+}
+```
 
 **Parameters** :
+
+Note: Parameters that are not required can be skipped. If so, the specific parameter must not occur in the passed path!
 
 | Name             | Description | Required | Note | Example |
 | ---------------- | ----------- | -------- | ---- | ------- |
@@ -621,7 +793,7 @@ The following object should be passed in the HTTP-Body:
 
 **Code** : `200 OK`
 
-**Content** : The API returns the updated challenge-object.
+**Content** : The API returns a success object.
 
 **Example** :
 ```json
@@ -639,7 +811,3 @@ The following object should be passed in the HTTP-Body:
 `404 Not Found` : The requested ressource can not be located. 
 
 `500 Internal Server Error` : The server can't process the request due to an internal error.
-
-<br>
-<br>
-<br>
