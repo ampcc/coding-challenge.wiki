@@ -1,5 +1,3 @@
-# Virual Environment Setup
-
 ## Installation
 
 1. Make sure you are running on the latest python3-version (initial version: 3.11.2)
