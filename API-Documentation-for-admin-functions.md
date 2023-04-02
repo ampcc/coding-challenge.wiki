@@ -125,7 +125,8 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 {
     "application": {
         "applicationId" : "1F2g591A",
-        "applicationKey" : "ea2c7f381b5f6a805cfa1b1a68ab9724e94ed819",
+        "applicationKey" : "ca2e80b7349c9ba92bc39f0f7b2f597ae007"
+        "applicationToken" : "ea2c7f381b5f6a805cfa1b1a68ab9724e94ed819",
         "passphrase" : "a4Xz!5T%",
         "challengeId" : 3,
         "operatingSystem" : "MacOS 13.0.1" 
@@ -190,7 +191,8 @@ Note: Parameters that are not required can be skipped. If so, the specific param
     "applications" : [
         {
             "applicationId" : "1F2g591A",
-            "applicationKey" : "ea2c7f381b5f6a805cfa1b1a68ab9724e94ed819",
+            "applicationKey" : "ca2e80b7349c9ba92bc39f0f7b2f597ae007"
+            "applicationToken" : "ea2c7f381b5f6a805cfa1b1a68ab9724e94ed819",
             "passphrase" : "a4Xz!5T%",
             "challengeId" : 3,
             "operatingSystem" : "MacOS 13.0.1" 
@@ -202,7 +204,8 @@ Note: Parameters that are not required can be skipped. If so, the specific param
         },
         {
             "applicationId" : "d3aFg5b8"
-            "applicationKey" : "9d8014b02a83a56bc2bcfc13423c6c33418bd2a9"
+            "applicationKey" : "ca2e80b7349c9ba92bc39f0f7b2f597ae007"
+            "applicationToken" : "9d8014b02a83a56bc2bcfc13423c6c33418bd2a9"
             "passphrase" : "f5!h/yg!"
             "challengeId" : 1,
             "operatingSystem" : "Windows 11 22H2" 
@@ -259,7 +262,8 @@ Note: Parameters that are not required can be skipped. If so, the specific param
     "applications" : [
         {
             "applicationId" : "1F2g591A",
-            "applicationKey" : "ea2c7f381b5f6a805cfa1b1a68ab9724e94ed819",
+            "applicationKey" : "ca2e80b7349c9ba92bc39f0f7b2f597ae007"
+            "applicationToken" : "ea2c7f381b5f6a805cfa1b1a68ab9724e94ed819",
             "passphrase" : "a4Xz!5T%",
             "challengeId" : 3,
             "operatingSystem" : "MacOS 13.0.1" 
@@ -271,7 +275,8 @@ Note: Parameters that are not required can be skipped. If so, the specific param
         },
         {
             "applicationId" : "d3aFg5b8"
-            "applicationKey" : "9d8014b02a83a56bc2bcfc13423c6c33418bd2a9"
+            "applicationKey" : "ca2e80b7349c9ba92bc39f0f7b2f597ae007"
+            "applicationToken" : "9d8014b02a83a56bc2bcfc13423c6c33418bd2a9"
             "passphrase" : "f5!h/yg!"
             "challengeId" : 1,
             "operatingSystem" : "Windows 11 22H2" 
@@ -302,7 +307,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 <a name="createApplication"></a>
 ## 5. Create Application
 
-**Description** : Method to create one application.
+**Description** : Method to create one application. The applicationKey shall later be part of the tmp-link to start or resume the coding-challenge.
 
 **URL** : `/api/admin/createApplication`
 
@@ -351,7 +356,8 @@ The following object should be passed in the HTTP-Body:
     "authentication": {
         "applicationId": "1F2g591A",
         "passphrase": "a4Xz!5T%",
-        "applicationKey": "ea2c7f381b5f6a805cfa1b1a68ab9724e94ed819"
+        "applicationKey" : "ca2e80b7349c9ba92bc39f0f7b2f597ae007"
+        "applicationToken" : "ea2c7f381b5f6a805cfa1b1a68ab9724e94ed819"
     }
 }
 ```
@@ -422,7 +428,8 @@ The following object should be passed in the HTTP-Body:
 {
     "application": {
         "applicationId" : "1F2g591A",
-        "applicationKey" : "ea2c7f381b5f6a805cfa1b1a68ab9724e94ed819",
+        "applicationKey" : "ca2e80b7349c9ba92bc39f0f7b2f597ae007"
+        "applicationToken" : "ea2c7f381b5f6a805cfa1b1a68ab9724e94ed819",
         "passphrase" : "a4Xz!5T%",
         "challengeId" : 3,
         "operatingSystem" : "MacOS 13.0.1" 
