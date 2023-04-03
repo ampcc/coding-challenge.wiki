@@ -32,7 +32,7 @@
 
 **Method** : `GET`
 
-**Authorization required** : Yes (Object containing application-key in Authorization field in HTTPS header)
+**Authorization required** : Yes (Object containing application-key in Authorization field in HTTP header)
 ```json
 {
     "applicationKey": "[valid application-key]",
@@ -89,7 +89,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 
 **Method** : `GET`
 
-**Authorization required** : Yes (Object containing passphrase in Authorization field in HTTPS header)
+**Authorization required** : Yes (Object containing passphrase in Authorization field in HTTP header)
 ```json
 {
     "passphrase": "[valid passphrase]",
@@ -145,7 +145,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 
 **Method** : `GET`
 
-**Authorization required** : Yes (Object containing applicationToken in Authorization field in HTTPS header)
+**Authorization required** : Yes (Object containing applicationToken in Authorization field in HTTP header)
 ```json
 {
     "applicationToken": "[valid application-token]",
@@ -207,7 +207,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 
 **Method** : `GET`
 
-**Authorization required** : Yes (Object containing applicationToken in Authorization field in HTTPS header)
+**Authorization required** : Yes (Object containing applicationToken in Authorization field in HTTP header)
 ```json
 {
     "applicationToken": "[valid application-token]",
