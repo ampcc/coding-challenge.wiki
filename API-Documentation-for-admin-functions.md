@@ -36,7 +36,7 @@
 
 **Method** : `GET`
 
-**Authorization required** : Yes (Object containing username and password in Authorization field in HTTPS header)
+**Authorization required** : Yes (Object containing username and password in Authorization field in HTTP header)
 ```json
 {
     "username": "[valid username]",
