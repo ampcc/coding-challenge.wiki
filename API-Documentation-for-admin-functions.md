@@ -24,6 +24,9 @@
 11. [ Edit Challenge ](#editChallenge)
 12. [ Delete Challenge](#deleteChallenge)
 
+<br>
+<br>
+
 <a name="generalErrorResponse"></a>
 # ⚠︎ GeneralErrorResponse
 
