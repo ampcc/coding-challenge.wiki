@@ -1,3 +1,7 @@
+[ ⚠︎ General Error Response ](#generalErrorResponse)
+
+---
+
 [ Account Functions ](#accountFunctions)
 1. [ Login ](#adminLogin)
 <br>
@@ -19,6 +23,17 @@
 10. [ Create Challenge](#createChallenge)
 11. [ Edit Challenge ](#editChallenge)
 12. [ Delete Challenge](#deleteChallenge)
+
+<a name="generalErrorResponse"></a>
+# ⚠︎ GeneralErrorResponse
+
+**Description** : Besides the status code, it is possible to pass a error-message to describe the specific error. The `errorMessage` field can be populated in the http-body on every http response:
+
+```json
+{
+    "errorMessage": "errorText"
+}
+```
 
 <br>
 <br>
