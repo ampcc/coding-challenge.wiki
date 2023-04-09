@@ -159,7 +159,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 
 **Method** : `GET`
 
-**Authorization required** : Yes (Application-token parameter in Authorization header):
+**Authorization required** : Yes (Application-token parameter in Authorization header). The key should be prefixed by the string literal "Token", with whitespace separating the two strings. For example:
 ```json
 "Authorization" : "Token [valid token]"
 ```
@@ -219,7 +219,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 
 **Method** : `GET`
 
-**Authorization required** : Yes (Application-token parameter in Authorization header):
+**Authorization required** : Yes (Application-token parameter in Authorization header). The key should be prefixed by the string literal "Token", with whitespace separating the two strings. For example:
 ```json
 "Authorization" : "Token [valid token]"
 ```
@@ -284,7 +284,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 
 **Method** : `GET`
 
-**Authorization required** : Yes (Application-token parameter in Authorization header):
+**Authorization required** : Yes (Application-token parameter in Authorization header). The key should be prefixed by the string literal "Token", with whitespace separating the two strings. For example:
 ```json
 "Authorization" : "Token [valid token]"
 ```
@@ -340,7 +340,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 
 **Method** : `POST`
 
-**Authorization required** : Yes (Application-token parameter in Authorization header):
+**Authorization required** : Yes (Application-token parameter in Authorization header). The key should be prefixed by the string literal "Token", with whitespace separating the two strings. For example:
 ```json
 "Authorization" : "Token [valid token]"
 ```
@@ -398,7 +398,7 @@ The following object should be passed in the HTTP-Body:
 
 **Method** : `GET`
 
-**Authorization required** : Yes (Application-token parameter in Authorization header):
+**Authorization required** : Yes (Application-token parameter in Authorization header). The key should be prefixed by the string literal "Token", with whitespace separating the two strings. For example:
 ```json
 "Authorization" : "Token [valid token]"
 ```
