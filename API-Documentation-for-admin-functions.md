@@ -51,7 +51,7 @@
 
 **URL** : `/api/admin/login`
 
-**Method** : `GET`
+**Method** : `POST`
 
 **Authorization required** : Yes (HTTP-parameters in body)
 ```json
