@@ -89,7 +89,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 
 ### Error Responses
 
-`401 Unauthorized` : The given credentials in the HTTP header are not correct.
+`401 Unauthorized` : The given credentials in the HTTP body are not correct.
 
 `404 Not Found` : The requested ressource can not be located. 
 
