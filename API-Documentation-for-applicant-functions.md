@@ -52,7 +52,7 @@
 
 **Authorization required** : Yes (HTTP-parameter in body)
 ```json
-"applicationKey": "[valid applicationKey ]",
+"applicationKey": "[ valid applicationKey ]",
 ```
 
 **Parameters**
