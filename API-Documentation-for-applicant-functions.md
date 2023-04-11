@@ -27,7 +27,7 @@
 <a name="generalErrorResponse"></a>
 # ⚠︎ GeneralErrorResponse
 
-**Description** : Besides the status code, it is possible to pass a error-message to describe the specific error. The `errorMessage` field can be populated in the http-body on every http response:
+**Description** : Besides the status code, it is possible to pass an error-message to describe the specific error. The `errorMessage` field can be populated in the http-body on every http response:
 
 ```json
 {
