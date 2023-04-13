@@ -5,21 +5,20 @@
 [ Account Functions ](#accountFunctions)
 
 1. [ Login With Application Key ](#loginWithApplicationKey)
-2. [ Login With Passphrase ](#loginWithPassphrase)
-3. [ Start Challenge ](#startChallenge)
+2. [ Start Challenge ](#startChallenge)
 
 <br>
 
 [ Application Functions ](#applicationFunctions)
 
-4. [ getApplicationStatus ](#getApplicationStatus)
+3. [ getApplicationStatus ](#getApplicationStatus)
 <br>
 
 [ Challenge Functions ](#challengeFunctions)
 
-5. [ Get Challenge ](#getChallenge)
-6. [ Upload Challenge ](#uploadChallenge)
-7. [ Submit Challenge ](#submitChallenge)
+4. [ Get Challenge ](#getChallenge)
+5. [ Upload Challenge ](#uploadChallenge)
+6. [ Submit Challenge ](#submitChallenge)
 
 <br>
 <br>
@@ -46,11 +45,28 @@
 
 **Description** : Method to login with the application-key. This key is unique and can be used to get the application-specific token. If the timeframe to complete the challenge is reached, the `410 Gone` response will be sent.
 
+This call should be performed after the temp-link is called. The temp-link consists of two parameters:
+
+```
+id = [valid applicationId]
+```
+```
+key = [valid applicationKey]
+```
+Example:
+```
+www.amplimind.io/application?id=A00000128&key=c12346193ee69f979b16f922eeb603afe627a2abc659d1ac968730f968795d6
+```
+<br>
+
 **URL** : `/api/application/loginWithKey`
 
-**Method** : `GET`
+**Method** : `POST`
 
 **Authorization required** : Yes (HTTP-parameter in body)
+```json
+"applicationId": "[ valid applicationId ]",
+```
 ```json
 "applicationKey": "[ valid applicationKey ]",
 ```
@@ -75,7 +91,6 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 ```json
 {
     "applicationToken": "62ce30b676d95ef439af5e1d84f9161034c67c4a",
-    "applicationId" : "00000113"
 }
 ```
 
@@ -96,7 +111,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 <br>
 <br>
 
-<a name="loginWithPassphrase"></a>
+<!--a name="loginWithPassphrase"></a>
 ## 2. Login With Passphrase
 
 **Description** : Method to login with a passphrase. If the timeframe to complete the challenge is reached, the `410 Gone` response will be sent.
@@ -148,10 +163,10 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 
 <br>
 <br>
-<br>
+<br-->
 
 <a name="startChallenge"></a>
-## 3. Start Challenge
+## 2. Start Challenge
 
 **Description** : Method to start a challenge. This interface should only be called once. It initializes the coding challenge for the specific application.
 
@@ -211,7 +226,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 # Application Functions
 
 <a name="getApplicationStatus"></a>
-## 4. Get Application Status
+## 3. Get Application Status
 
 **Description** : Method to get applicant-relevant application details.
 
@@ -276,7 +291,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 # Challenge Functions
 
 <a name="getChallenge"></a>
-## 5. Get Challenge
+## 4. Get Challenge
 
 **Description** : Method to get one challenge object.
 
@@ -332,7 +347,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 <br>
 
 <a name="uploadChallenge"></a>
-## 6. Upload Challenge
+## 5. Upload Challenge
 
 **Description** : Method to upload one challenge.
 
@@ -390,7 +405,7 @@ The following object should be passed in the HTTP-Body:
 <br>
 
 <a name="submitChallenge"></a>
-## 7. Submit Challenge
+## 6. Submit Challenge
 
 **Description** : Method to submit one challenge.
 
