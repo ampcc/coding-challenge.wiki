@@ -300,7 +300,6 @@ The following object should be passed in the HTTP-Body:
         "applicationId": "A0000113",
         "passphrase": "a4Xz!5T%",
         "applicationKey" : "ca2e80b7349c9ba92bc39f0f7b2f597ae007"
-        "applicationToken" : "ea2c7f381b5f6a805cfa1b1a68ab9724e94ed819"
     }
 }
 ```
