@@ -291,16 +291,12 @@ The following object should be passed in the HTTP-Body:
 
 **Code** : `200 OK`
 
-**Content** : The API returns an authentication object.
+**Content** : The API returns an success object. Furthermore the Backend service sends an email to the application email containing the credentials (link and passphrase). 
 
 **Example** : 
 ```json
 {
-    "authentication": {
-        "applicationId": "A0000113",
-        "passphrase": "a4Xz!5T%",
-        "applicationKey" : "ca2e80b7349c9ba92bc39f0f7b2f597ae007"
-    }
+    "success":"true"
 }
 ```
 
