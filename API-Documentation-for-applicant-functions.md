@@ -45,7 +45,7 @@
 
 **Description** : Method to login with the application-key. This key is unique and can be used to get the application-specific token. If the timeframe to complete the challenge is reached, the `410 Gone` response will be sent.
 
-This call should be performed after the temp-link is called. The temp-link consists of two parameters:
+The described login API-Call should be performed, after the temp-link is called. The temp-link itself consists of two query parameters:
 
 ```
 id = [valid applicationId]
@@ -57,6 +57,8 @@ Example:
 ```
 www.amplimind.io/application?id=A0000113&key=c12346193ee69f979b16f922eeb603afe627a2abc659d1ac968730f968795d6
 ```
+After a successful request to the link above, the Frontend performes an API-Call to the Backend as described below.
+
 <br>
 
 **URL** : `/api/application/loginWithKey`
