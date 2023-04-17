@@ -289,7 +289,7 @@ The following object should be passed in the HTTP-Body:
 
 ### Success Response
 
-**Code** : `200 OK`
+**Code** : `201 Created`
 
 **Content** : The API returns an success object. Furthermore the Backend service sends an email to the application email containing the credentials (link and passphrase). 
 
@@ -303,6 +303,10 @@ The following object should be passed in the HTTP-Body:
 <br>
 
 ### Error Responses
+
+`204 No Content` : Request body is empty.
+
+`400 Bad Request` : The parameters are in the wrong structure.
 
 `403 Forbidden` : The requestor does not have the required rights to access the ressource.
 
