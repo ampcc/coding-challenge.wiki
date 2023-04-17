@@ -314,6 +314,8 @@ The following object should be passed in the HTTP-Body:
 
 `409 Conflict` : The ressource does already exist.
 
+`422 Unprocessable Entity` : The API can not operate because of missing data.
+
 `500 Internal Server Error` : The server can't process the request due to an internal error.
 
 <br>
