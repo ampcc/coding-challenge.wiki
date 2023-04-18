@@ -34,7 +34,7 @@
 
 ```json
 {
-    "detail": "errorText"
+    "errorMessage": "errorText"
 }
 ```
 
