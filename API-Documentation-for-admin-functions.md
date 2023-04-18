@@ -534,8 +534,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 **Example** :
 ```json
 {
-    "id" : 20
-    "challengeId" : "4",
+    "challengeId" : 4,
     "challengeHeading" : "Binarysearch",
     "challengeText" : "Implement the binary-search-algorithm ..."
 }
@@ -590,27 +589,27 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 ```json
 [
     {
-        "challengeId" : "0",
+        "challengeId" : 0,
         "challengeHeading" : "Reverse String",
         "challengeText" : "Implement a function that reverses a string ..."
     },
     {
-        "challengeId" : "1",
+        "challengeId" : 1,
         "challengeHeading" : "Pascal's triangle",
         "challengeText" : "Implement a function that prints the Pascal's triangle to a height of n ..."
     },
     {
-        "challengeId" : "2",
+        "challengeId" : 2,
         "challengeHeading" : "Scaled output",
         "challengeText" : "Print a number in '*' ..."
     },
     {
-        "challengeId" : "3",
+        "challengeId" : 3,
         "challengeHeading" : "Dijkstra algorithm",
         "challengeText" : "Implement the dijkstra algorithm ..."
     },
     {
-        "challengeId" : "4",
+        "challengeId" : 4,
         "challengeHeading" : "Binarysearch",
         "challengeText" : "Implement the binary-search-algorithm ..."
     }
