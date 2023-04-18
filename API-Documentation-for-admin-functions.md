@@ -139,17 +139,17 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 **Example** : 
 ```json
 {
-    "application": {
-        "applicationId" : "A0000113",
-        "applicationKey" : "ca2e80b7349c9ba92bc39f0f7b2f597ae007"
-        "passphrase" : "a4Xz!5T%",
-        "challengeId" : 3,
-        "operatingSystem" : "MacOS 13.0.1" 
-        "programmingLanguage" : "Python"
-        "expiry" : 1680711898,
-        "submission" : 1680711800,
-        "githubRepo" : "https://github.com/ampcc/application1F2g591A_coding-challenge3",
-        "status" : 2
+    "id" : 20,
+    "applicationId" : "A0000113",
+    "applicationKey" : "ca2e80b7349c9ba92bc39f0f7b2f597ae007"
+    "passphrase" : "a4Xz!5T%",
+    "challengeId" : 3,
+    "operatingSystem" : "MacOS 13.0.1" 
+    "programmingLanguage" : "Python"
+    "expiry" : 1680711898,
+    "submission" : 1680711800,
+    "githubRepo" : "https://github.com/ampcc/application1F2g591A_coding-challenge3",
+    "status" : 2
     }
 }
 ```
@@ -201,34 +201,33 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 
 **Example** : 
 ```json
-{
-    "applications" : [
-        {
-            "applicationId" : "A0000113",
-            "applicationKey" : "ca2e80b7349c9ba92bc39f0f7b2f597ae007"
-            "passphrase" : "a4Xz!5T%",
-            "challengeId" : 3,
-            "operatingSystem" : "MacOS 13.0.1" 
-            "programmingLanguage" : "Python"
-            "expiry" : 1680711898,
-            "submission" : 1680711800,
-            "githubRepo" : "https://github.com/ampcc/application1F2g591A_coding-challenge3",
-            "status" : 2
-        },
-        {
-            "applicationId" : "A0000113"
-            "applicationKey" : "ca2e80b7349c9ba92bc39f0f7b2f597ae007"
-            "passphrase" : "f5!h/yg!"
-            "challengeId" : 1,
-            "operatingSystem" : "Windows 11 22H2" 
-            "programmingLanguage" : "JavaScript"
-            "expiry" : 1680711898,
-            "submission" : 1680711800,
-            "githubRepo" : "https://github.com/ampcc/applicationd3aFg5b8_coding-challenge1",
-            "status" : 2
-        }
-    ]
-}
+[
+    {
+        "id" : 20,
+        "applicationId" : "A0000113",
+        "applicationKey" : "ca2e80b7349c9ba92bc39f0f7b2f597ae007"
+        "passphrase" : "a4Xz!5T%",
+        "challengeId" : 3,
+        "operatingSystem" : "MacOS 13.0.1" 
+        "programmingLanguage" : "Python"
+        "expiry" : 1680711898,
+        "submission" : 1680711800,
+        "githubRepo" : "https://github.com/ampcc/application1F2g591A_coding-challenge3",
+        "status" : 2
+    },
+    {
+        "applicationId" : "A0000113"
+        "applicationKey" : "ca2e80b7349c9ba92bc39f0f7b2f597ae007"
+        "passphrase" : "f5!h/yg!"
+        "challengeId" : 1,
+        "operatingSystem" : "Windows 11 22H2" 
+        "programmingLanguage" : "JavaScript"
+        "expiry" : 1680711898,
+        "submission" : 1680711800,
+        "githubRepo" : "https://github.com/ampcc/applicationd3aFg5b8_coding-challenge1",
+        "status" : 2
+    }
+]
 ```
 
 <br>
@@ -368,18 +367,17 @@ The following object should be passed in the HTTP-Body:
 **Example** : 
 ```json
 {
-    "application": {
-        "applicationId" : "A0000113",
-        "applicationKey" : "ca2e80b7349c9ba92bc39f0f7b2f597ae007"
-        "passphrase" : "a4Xz!5T%",
-        "challengeId" : 3,
-        "operatingSystem" : "MacOS 13.0.1" 
-        "programmingLanguage" : "Python"
-        "expiry" : 1680711898,
-        "submission" : 1680711800,
-        "githubRepo" : "https://github.com/ampcc/application1F2g591A_coding-challenge3",
-        "status" : 2
-    }
+    "id" : 20,
+    "applicationId" : "A0000113",
+    "applicationKey" : "ca2e80b7349c9ba92bc39f0f7b2f597ae007"
+    "passphrase" : "a4Xz!5T%",
+    "challengeId" : 3,
+    "operatingSystem" : "MacOS 13.0.1" 
+    "programmingLanguage" : "Python"
+    "expiry" : 1680711898,
+    "submission" : 1680711800,
+    "githubRepo" : "https://github.com/ampcc/application1F2g591A_coding-challenge3",
+    "status" : 2
 }
 ```
 
