@@ -672,7 +672,8 @@ The following object should be passed in the HTTP-Body:
 **Example** :
 ```json
 {
-    "success":"true"
+    "challengeHeading" : "[challengeHeading]",
+    "challengeText" : "[challengeText]" 
 }
 ```
 
@@ -732,7 +733,8 @@ The following object should be passed in the HTTP-Body:
 **Example** :
 ```json
 {
-    "success":"true"
+    "challengeHeading" : "[updatedChallengeHeading]",
+    "challengeText" : "[updatedChallengeText]" 
 }
 ```
 
