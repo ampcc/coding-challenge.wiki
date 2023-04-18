@@ -600,8 +600,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 
 **Example** :
 ```json
-{
-    "challenges" : [
+[
         {
             "challengeId" : "0",
             "challengeHeading" : "Reverse String",
@@ -627,8 +626,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
             "challengeHeading" : "Binarysearch",
             "challengeText" : "Implement the binary-search-algorithm ..."
         }
-    ]
-}
+]
 ```
 
 <br>
