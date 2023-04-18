@@ -264,12 +264,10 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 The following object should be passed in the HTTP-Body:
 ```json
 {
-    "application" : {
-        "applicationId" : "[applicationId]",
-        "applicantEmail" : "[applicantEmail]",
-        "challengeId" : "[challengeId]",
-        "days" : "[days]"    
-    }
+    "applicationId" : "[applicationId]",
+    "applicantEmail" : "[applicantEmail]",
+    "challengeId" : "[challengeId]",
+    "days" : "[days]"    
 }
 ```
 | Name              | Description | Required | Note | Example |
@@ -338,12 +336,10 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 The following object should be passed in the HTTP-Body:
 ```json
 {
-    "application" : {
-        "applicationStatus" : "[applicationStatus]",
-        "applicantEmail" : "[applicantEmail]",
-        "challengeId" : "[challengeId]",
-        "extendDays" : "[extendDays]"    
-    }
+    "applicationStatus" : "[applicationStatus]",
+    "applicantEmail" : "[applicantEmail]",
+    "challengeId" : "[challengeId]",
+    "extendDays" : "[extendDays]"    
 }
 ```
 | Name              | Description | Required | Note | Example |
