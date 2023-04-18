@@ -379,6 +379,8 @@ The following object should be passed in the HTTP-Body:
 
 ### Error Responses
 
+`400 Bad Request` : The parameters are in the wrong structure.
+
 `403 Forbidden` : The requestor does not have the required rights to access the ressource.
 
 `404 Not Found` : The requested ressource can not be located. 
