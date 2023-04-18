@@ -534,6 +534,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 **Example** :
 ```json
 {
+    "id" : 20
     "challengeId" : "4",
     "challengeHeading" : "Binarysearch",
     "challengeText" : "Implement the binary-search-algorithm ..."
@@ -588,31 +589,31 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 **Example** :
 ```json
 [
-        {
-            "challengeId" : "0",
-            "challengeHeading" : "Reverse String",
-            "challengeText" : "Implement a function that reverses a string ..."
-        },
-        {
-            "challengeId" : "1",
-            "challengeHeading" : "Pascal's triangle",
-            "challengeText" : "Implement a function that prints the Pascal's triangle to a height of n ..."
-        },
-        {
-            "challengeId" : "2",
-            "challengeHeading" : "Scaled output",
-            "challengeText" : "Print a number in '*' ..."
-        },
-        {
-            "challengeId" : "3",
-            "challengeHeading" : "Dijkstra algorithm",
-            "challengeText" : "Implement the dijkstra algorithm ..."
-        },
-        {
-            "challengeId" : "4",
-            "challengeHeading" : "Binarysearch",
-            "challengeText" : "Implement the binary-search-algorithm ..."
-        }
+    {
+        "challengeId" : "0",
+        "challengeHeading" : "Reverse String",
+        "challengeText" : "Implement a function that reverses a string ..."
+    },
+    {
+        "challengeId" : "1",
+        "challengeHeading" : "Pascal's triangle",
+        "challengeText" : "Implement a function that prints the Pascal's triangle to a height of n ..."
+    },
+    {
+        "challengeId" : "2",
+        "challengeHeading" : "Scaled output",
+        "challengeText" : "Print a number in '*' ..."
+    },
+    {
+        "challengeId" : "3",
+        "challengeHeading" : "Dijkstra algorithm",
+        "challengeText" : "Implement the dijkstra algorithm ..."
+    },
+    {
+        "challengeId" : "4",
+        "challengeHeading" : "Binarysearch",
+        "challengeText" : "Implement the binary-search-algorithm ..."
+    }
 ]
 ```
 
@@ -651,10 +652,8 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 The following object should be passed in the HTTP-Body:
 ```json
 {
-    "challenge" : {
-        "challengeHeading" : "[challengeHeading]",
-        "challengeText" : "[challengeText]"    
-    }
+    "challengeHeading" : "[challengeHeading]",
+    "challengeText" : "[challengeText]"    
 }
 ```
 | Name              | Description | Required | Note | Example |
@@ -674,11 +673,7 @@ The following object should be passed in the HTTP-Body:
 **Example** :
 ```json
 {
-    "challenge" : {
-        "challengeId" : "4",
-        "challengeHeading" : "Binarysearch",
-        "challengeText" : "Implement the binary-search-algorithm ..."
-    }
+    "success":"true"
 }
 ```
 
@@ -717,10 +712,8 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 The following object should be passed in the HTTP-Body:
 ```json
 {
-    "challenge" : {
-        "challengeHeading" : "[challengeHeading]",
-        "challengeText" : "[challengeText]"    
-    }
+    "challengeHeading" : "[challengeHeading]",
+    "challengeText" : "[challengeText]"    
 }
 ```
 | Name              | Description | Required | Note | Example |
@@ -740,11 +733,7 @@ The following object should be passed in the HTTP-Body:
 **Example** :
 ```json
 {
-    "challenge" : {
-        "challengeId" : "4",
-        "challengeHeading" : "Binarysearch",
-        "challengeText" : "Implement the binary-search-algorithm ..."
-    }
+    "success":"true"
 }
 ```
 
