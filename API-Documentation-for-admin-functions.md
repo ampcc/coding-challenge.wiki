@@ -150,7 +150,6 @@ Note: Parameters that are not required can be skipped. If so, the specific param
     "submission" : 1680711800,
     "githubRepo" : "https://github.com/ampcc/application1F2g591A_coding-challenge3",
     "status" : 2
-    }
 }
 ```
 
