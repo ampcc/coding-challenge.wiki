@@ -361,17 +361,18 @@ The following object should be passed in the HTTP-Body:
 **Example** : 
 ```json
 {
-    "id" : 20,
-    "applicationId" : "A0000113",
-    "applicationKey" : "ca2e80b7349c9ba92bc39f0f7b2f597ae007"
-    "passphrase" : "a4Xz!5T%",
-    "challengeId" : 3,
-    "operatingSystem" : "MacOS 13.0.1" 
-    "programmingLanguage" : "Python"
-    "expiry" : 1680711898,
-    "submission" : 1680711800,
-    "githubRepo" : "https://github.com/ampcc/application1F2g591A_coding-challenge3",
-    "status" : 2
+    "id": 0,
+    "applicationId": "12312312",
+    "challengeId": 3,
+    "operatingSystem": "MacOS 13.0.1",
+    "programmingLanguage": "Python",
+    "expiry": 1681848824.0,
+    "submission": 1011712500.0,
+    "githubRepo": "https://github.com/ampcc/application1F2g591A_coding-challenge3",
+    "status": "2",
+    "applicantEmail": "test@test.com",
+    "created": 1681848824.0,
+    "modified": 1681848934.253202
 }
 ```
 
