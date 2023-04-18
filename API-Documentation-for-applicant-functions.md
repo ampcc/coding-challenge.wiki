@@ -201,11 +201,9 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 **Example** : 
 ```json
 {
-    "challenge" : {
-        "challengeId" : "4",
-        "challengeHeading" : "Binarysearch",
-        "challengeText" : "Implement the binary-search-algorithm ..."
-    }
+    "challengeId" : "4",
+    "challengeHeading" : "Binarysearch",
+    "challengeText" : "Implement the binary-search-algorithm ..."
 }
 ```
 
@@ -262,15 +260,13 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 **Example** : 
 ```json
 {
-    "status": {
-        "applicationId" : "A0000113",
-        "challengeId" : 3,
-        "operatingSystem" : "MacOS 13.0.1" 
-        "programmingLanguage" : "Python"
-        "expiry" : "Sun Dec 31 2023 23:59:00 GMT+0100 (Mitteleuropäische Normalzeit)",
-        "submission" : "Thu Dec 28 2023 11:23:22 GMT+0100 (Mitteleuropäische Normalzeit)",
-        "progress" : 2
-    }
+    "applicationId" : "A0000113",
+    "challengeId" : 3,
+    "operatingSystem" : "MacOS 13.0.1" 
+    "programmingLanguage" : "Python"
+    "expiry" : "Sun Dec 31 2023 23:59:00 GMT+0100 (Mitteleuropäische Normalzeit)",
+    "submission" : "Thu Dec 28 2023 11:23:22 GMT+0100 (Mitteleuropäische Normalzeit)",
+    "progress" : 2
 }
 ```
 
@@ -327,11 +323,9 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 **Example** :
 ```json
 {
-    "challenge" : {
-        "challengeId" : "4",
-        "challengeHeading" : "Binarysearch",
-        "challengeText" : "Implement the binary-search-algorithm ..."
-    }
+    "challengeId" : "4",
+    "challengeHeading" : "Binarysearch",
+    "challengeText" : "Implement the binary-search-algorithm ..."
 }
 ```
 
