@@ -545,11 +545,9 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 **Example** :
 ```json
 {
-    "challenge" : {
-        "challengeId" : "4",
-        "challengeHeading" : "Binarysearch",
-        "challengeText" : "Implement the binary-search-algorithm ..."
-    }
+    "challengeId" : "4",
+    "challengeHeading" : "Binarysearch",
+    "challengeText" : "Implement the binary-search-algorithm ..."
 }
 ```
 
