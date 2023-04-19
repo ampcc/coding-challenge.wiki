@@ -361,7 +361,6 @@ The following object should be passed in the HTTP-Body:
 **Example** : 
 ```json
 {
-    "id": 0,
     "applicationId": "12312312",
     "challengeId": 3,
     "operatingSystem": "MacOS 13.0.1",
