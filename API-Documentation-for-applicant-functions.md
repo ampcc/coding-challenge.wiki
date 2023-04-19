@@ -408,7 +408,7 @@ The following object should be passed in the HTTP-Body:
 
 **URL** : `/api/application/submitChallenge`
 
-**Method** : `POST`
+**Method** : `PUT`
 
 **Authorization required** : Yes (Application-token parameter in Authorization header). The key should be prefixed by the string literal "Token", with whitespace separating the two strings. For example:
 ```json
