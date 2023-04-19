@@ -139,7 +139,6 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 **Example** : 
 ```json
 {
-    "id" : 20,
     "applicationId" : "A0000113",
     "applicationKey" : "ca2e80b7349c9ba92bc39f0f7b2f597ae007"
     "passphrase" : "a4Xz!5T%",
@@ -202,7 +201,6 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 ```json
 [
     {
-        "id" : 20,
         "applicationId" : "A0000113",
         "applicationKey" : "ca2e80b7349c9ba92bc39f0f7b2f597ae007"
         "passphrase" : "a4Xz!5T%",
@@ -215,7 +213,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
         "status" : 2
     },
     {
-        "applicationId" : "A0000113"
+        "applicationId" : "A0000114"
         "applicationKey" : "ca2e80b7349c9ba92bc39f0f7b2f597ae007"
         "passphrase" : "f5!h/yg!"
         "challengeId" : 1,
