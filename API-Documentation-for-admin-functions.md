@@ -301,7 +301,7 @@ The following object should be passed in the HTTP-Body:
 
 `400 Bad Request` : The parameters are in the wrong structure.
 
-`403 Forbidden` : The requestor does not have the required rights to access the ressource.
+`401 Unauthorized` : The requestor does not have the required rights to access the ressource.
 
 `404 Not Found` : The requested ressource can not be located. 
 
@@ -379,13 +379,17 @@ The following object should be passed in the HTTP-Body:
 
 ### Error Responses
 
+`204 No Content` : Request body is empty.
+
 `400 Bad Request` : The parameters are in the wrong structure.
 
-`403 Forbidden` : The requestor does not have the required rights to access the ressource.
+`401 Unauthorized` : The requestor does not have the required rights to access the ressource.
 
 `404 Not Found` : The requested ressource can not be located. 
 
 `500 Internal Server Error` : The server can't process the request due to an internal error.
+
+Info: On the Error Codes `204 No Content` and `400 Bad Request` the API returns the original unchanged application object
 
 <br>
 <br>
@@ -433,7 +437,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 
 ### Error Responses
 
-`403 Forbidden` : The requestor does not have the required rights to access the ressource.
+`401 Unauthorized` : The requestor does not have the required rights to access the ressource.
 
 `404 Not Found` : The requested ressource can not be located. 
 
