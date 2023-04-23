@@ -140,8 +140,6 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 ```json
 {
     "applicationId" : "A0000113",
-    "applicationKey" : "ca2e80b7349c9ba92bc39f0f7b2f597ae007"
-    "passphrase" : "a4Xz!5T%",
     "challengeId" : 3,
     "operatingSystem" : "MacOS 13.0.1" 
     "programmingLanguage" : "Python"
@@ -202,8 +200,6 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 [
     {
         "applicationId" : "A0000113",
-        "applicationKey" : "ca2e80b7349c9ba92bc39f0f7b2f597ae007"
-        "passphrase" : "a4Xz!5T%",
         "challengeId" : 3,
         "operatingSystem" : "MacOS 13.0.1" 
         "programmingLanguage" : "Python"
@@ -214,8 +210,6 @@ Note: Parameters that are not required can be skipped. If so, the specific param
     },
     {
         "applicationId" : "A0000114"
-        "applicationKey" : "ca2e80b7349c9ba92bc39f0f7b2f597ae007"
-        "passphrase" : "f5!h/yg!"
         "challengeId" : 1,
         "operatingSystem" : "Windows 11 22H2" 
         "programmingLanguage" : "JavaScript"
@@ -290,7 +284,6 @@ The following object should be passed in the HTTP-Body:
     "status": "0",
     "expiry": 1681848824.0,
     "tmpLink": "www.amplimind.io/application?id=A0000113&key=c12346193ee69f979b16f922eeb603afe627a2abc659d1ac968730f968795d6"
-    "passphrase": "a4Xz!5T%"
 }
 ```
 
