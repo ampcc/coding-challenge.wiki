@@ -285,7 +285,7 @@ The following object should be passed in the HTTP-Body:
 **Example** : 
 ```json
 {
-    "applicationId": "12312312",
+    "applicationId": "A0000113",
     "created": 1681848824.0,
     "status": "0",
     "expiry": 1681848824.0,
