@@ -287,7 +287,7 @@ The following object should be passed in the HTTP-Body:
 {
     "applicationId": "12312312",
     "created": 1681848824.0,
-    "status": "2",
+    "status": "0",
     "expiry": 1681848824.0,
     "tmpLink": "www.amplimind.io/application?id=A0000113&key=c12346193ee69f979b16f922eeb603afe627a2abc659d1ac968730f968795d6"
     "passphrase": "a4Xz!5T%"
