@@ -48,9 +48,6 @@
 The described login API-Call should be performed, after the temp-link is called. The temp-link itself consists of two query parameters:
 
 ```
-id = [valid applicationId]
-```
-```
 key = [valid applicationKey]
 ```
 Example:
