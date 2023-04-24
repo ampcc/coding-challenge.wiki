@@ -45,7 +45,7 @@
 
 **Description** : Method to login with the application-key. This key is unique and can be used to get the application-specific token. If the timeframe to complete the challenge is reached, the `410 Gone` response will be sent.
 
-The described login API-Call should be performed, after the temp-link is called. The temp-link itself consists of two query parameters:
+The described login API-Call should be performed, after the temp-link is called. The temp-link itself consists of the following query parameter:
 
 ```
 key = [valid applicationKey]
