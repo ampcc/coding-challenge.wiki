@@ -64,7 +64,7 @@ After a successful request to the link above, the Frontend performes an API-Call
 
 **Authorization required** : Yes (Arguement in path)
 ```json
-/api/application/loginWithKey[ valid key ],
+/api/application/loginWithKey[ valid key ]
 ```
 
 **Parameters**
