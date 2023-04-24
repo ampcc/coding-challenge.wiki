@@ -62,9 +62,9 @@ After a successful request to the link above, the Frontend performes an API-Call
 
 **Method** : `POST`
 
-**Authorization required** : Yes (HTTP-parameter in body)
+**Authorization required** : Yes (Arguement in path)
 ```json
-"key": "[ valid key ]",
+/api/application/loginWithKey[ valid key ],
 ```
 
 **Parameters**
