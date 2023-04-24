@@ -87,7 +87,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 **Example** : 
 ```json
 {
-    "applicationToken": "62ce30b676d95ef439af5e1d84f9161034c67c4a",
+    "token": "62ce30b676d95ef439af5e1d84f9161034c67c4a",
 }
 ```
 
@@ -141,7 +141,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 **Example** : 
 ```json
 {
-    "applicationToken" : "62ce30b676d95ef439af5e1d84f9161034c67c4a",
+    "token" : "62ce30b676d95ef439af5e1d84f9161034c67c4a",
     "applicationId" : "A0000113"
 }
 ```
