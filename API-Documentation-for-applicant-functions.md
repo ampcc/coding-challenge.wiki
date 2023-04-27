@@ -58,14 +58,14 @@ After a successful request to the link above, the Frontend performes an API-Call
 
 <br>
 
-**URL** : `/api/application/loginWithKey`
+**URL** : `/api/application/loginWithKey/{key}`
 
 **Method** : `POST`
 
 **Authorization required** : Yes (Arguement in path)
 
 ```
-/api/application/loginWithKey[valid applicationKey]
+/api/application/loginWithKey/[valid key]
 ```
 
 **Parameters**
