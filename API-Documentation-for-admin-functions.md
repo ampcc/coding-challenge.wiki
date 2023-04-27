@@ -283,7 +283,7 @@ The following object should be passed in the HTTP-Body:
     "created": 1681848824.0,
     "status": "0",
     "expiry": 1681848824.0,
-    "tmpLink": "www.amplimind.io/application?key=c12346193ee69f979b16f922eeb603afe627a2abc659d1ac968730f968795d6"
+    "tmpLink": "www.amplimind.io/application/c12346193ee69f979b16f922eeb603afe627a2abc91ac968730f968795d6"
 }
 ```
 
