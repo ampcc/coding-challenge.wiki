@@ -52,7 +52,7 @@ key = [valid applicationKey]
 ```
 Example:
 ```
-www.amplimind.io/application?key=c12346193ee69f979b16f922eeb603afe627a2abc659d1ac968730f968795d6
+www.amplimind.io/application/c12346193ee69f979b16f922eeb603afe627a2abc659d1ac968730f968795d6
 ```
 After a successful request to the link above, the Frontend performes an API-Call to the Backend as described below.
 
