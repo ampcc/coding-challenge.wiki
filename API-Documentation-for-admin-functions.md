@@ -136,7 +136,7 @@ The following object should be passed in the HTTP-Body:
 
 ### Success Response
 
-**Code** : `200 OK`
+**Code** : `202 Accepted`
 
 **Content** : The API returns a success object. The admin user stays logged in with their previous token.
 
@@ -152,6 +152,8 @@ The following object should be passed in the HTTP-Body:
 ### Error Responses
 
 `401 Unauthorized` : The given credentials in the HTTP body are not correct.
+
+`403 Forbidden`: The given (old) password is not correct!
 
 `404 Not Found` : The requested ressource can not be located. 
 
