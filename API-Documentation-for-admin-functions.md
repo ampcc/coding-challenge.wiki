@@ -100,10 +100,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 <br>
 <br>
 
-<a name="accountFunctions"></a>
-# Account Functions
-
-<a name="adminLogin"></a>
+<a name="changePassword"></a>
 ## 2. Change Password
 
 **Description** : Method to change the password of the currently logged in admin user.
