@@ -103,7 +103,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 <a name="changePassword"></a>
 ## 2. Change Password
 
-**Description** : Method to change the password of the currently logged in admin user.
+**Description** : Method to change the password of the currently logged in admin user. Note: In the current implementation the backend does not check if the new password meets any requirements!
 
 **URL** : `/api/admin/changePassword`
 
