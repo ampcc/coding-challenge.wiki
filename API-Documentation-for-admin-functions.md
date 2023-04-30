@@ -107,7 +107,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 
 **URL** : `/api/admin/changePassword`
 
-**Method** : `POST`
+**Method** : `PUT`
 
 **Authorization required** : Yes (Admin-token parameter in Authorization header). The key should be prefixed by the string literal "Token", with whitespace separating the two strings. For example:
 ```json
