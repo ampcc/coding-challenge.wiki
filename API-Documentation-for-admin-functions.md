@@ -151,6 +151,8 @@ The following object should be passed in the HTTP-Body:
 
 ### Error Responses
 
+`400 Bad Request`: The server can not process the request.
+
 `401 Unauthorized` : The given credentials in the HTTP body are not correct.
 
 `403 Forbidden`: The given (old) password is not correct!
@@ -218,11 +220,9 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 
 ### Error Responses
 
-`403 Forbidden` : The requestor does not have the required rights to access the ressource.
+`401 Unauthorized` : The given credentials in the HTTP body are not correct.
 
 `404 Not Found` : The requested ressource can not be located. 
-
-`500 Internal Server Error` : The server can't process the request due to an internal error.
 
 <br>
 <br>
@@ -289,7 +289,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 
 ### Error Responses
 
-`403 Forbidden` : The requestor does not have the required rights to access the ressource.
+`401 Unauthorized` : The given credentials in the HTTP body are not correct.
 
 `404 Not Found` : The requested ressource can not be located. 
 
@@ -606,6 +606,8 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 
 ### Error Responses
 
+`400 Bad Request`: The server can not process the request.
+
 `403 Forbidden` : The requestor does not have the required rights to access the ressource.
 
 `404 Not Found` : The requested ressource can not be located. 
@@ -727,7 +729,7 @@ The following object should be passed in the HTTP-Body:
 
 ### Success Response
 
-**Code** : `200 OK`
+**Code** : `201 CREATED`
 
 **Content** : The API returns the updated challenge-object.
 
@@ -742,6 +744,8 @@ The following object should be passed in the HTTP-Body:
 <br>
 
 ### Error Responses
+
+`400 Bad Request`: The server can not process the request.
 
 `403 Forbidden` : The requestor does not have the required rights to access the ressource.
 
@@ -804,9 +808,13 @@ The following object should be passed in the HTTP-Body:
 
 ### Error Responses
 
+`400 Bad Request`: The server can not process the request.
+
 `403 Forbidden` : The requestor does not have the required rights to access the ressource.
 
 `404 Not Found` : The requested ressource can not be located. 
+
+`409 Conflict` : There are multiple challenges for the passed challengeId. This should never happen.
 
 `500 Internal Server Error` : The server can't process the request due to an internal error.
 
@@ -859,5 +867,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 `403 Forbidden` : The requestor does not have the required rights to access the ressource.
 
 `404 Not Found` : The requested ressource can not be located. 
+
+`409 Conflict` : There are multiple challenges for the passed challengeId. This should never happen.
 
 `500 Internal Server Error` : The server can't process the request due to an internal error.
