@@ -4,21 +4,21 @@
 
 [ Account Functions ](#accountFunctions)
 
-1. [ Login With Application Key ](#loginWithApplicationKey)
-2. [ Start Challenge ](#startChallenge)
+14. [ Login With Application Key ](#loginWithApplicationKey)
+15. [ Start Challenge ](#startChallenge)
 
 <br>
 
 [ Application Functions ](#applicationFunctions)
 
-3. [ getApplicationStatus ](#getApplicationStatus)
+16. [ getApplicationStatus ](#getApplicationStatus)
 <br>
 
 [ Challenge Functions ](#challengeFunctions)
 
-4. [ Get Challenge ](#getChallenge)
-5. [ Upload Challenge ](#uploadChallenge)
-6. [ Submit Challenge ](#submitChallenge)
+17. [ Get Challenge ](#getChallenge)
+18. [ Upload Challenge ](#uploadChallenge)
+19. [ Submit Challenge ](#submitChallenge)
 
 <br>
 <br>
@@ -41,7 +41,7 @@
 # Account Functions
 
 <a name="loginWithApplicationKey"></a>
-## 1. Login With Application Key
+## 14. Login With Application Key
 
 **Description** : Method to login with the application-key. This key is unique and can be used to get the application-specific token. If the timeframe to complete the challenge is reached, the `410 Gone` response will be sent.
 
@@ -109,7 +109,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 <br>
 
 <!--a name="loginWithPassphrase"></a>
-## 2. Login With Passphrase
+## 14. Login With Passphrase
 
 **Description** : Method to login with a passphrase. If the timeframe to complete the challenge is reached, the `410 Gone` response will be sent.
 
@@ -163,7 +163,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 <br-->
 
 <a name="startChallenge"></a>
-## 2. Start Challenge
+## 15. Start Challenge
 
 **Description** : Method to start a challenge. This interface should only be called once. It initializes the coding challenge for the specific application.
 
@@ -221,7 +221,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 # Application Functions
 
 <a name="getApplicationStatus"></a>
-## 3. Get Application Status
+## 16. Get Application Status
 
 **Description** : Method to get applicant-relevant application details.
 
@@ -283,7 +283,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 # Challenge Functions
 
 <a name="getChallenge"></a>
-## 4. Get Challenge
+## 17. Get Challenge
 
 **Description** : Method to get one challenge object.
 
@@ -336,7 +336,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 <br>
 
 <a name="uploadChallenge"></a>
-## 5. Upload Challenge
+## 18. Upload Challenge
 
 **Description** : Method to upload one challenge.
 
@@ -394,7 +394,7 @@ The following object should be passed in the HTTP-Body:
 <br>
 
 <a name="submitChallenge"></a>
-## 6. Submit Challenge
+## 19. Submit Challenge
 
 **Description** : Method to submit one challenge.
 
