@@ -99,7 +99,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 
 `404 Not Found` : The requested ressource can not be located.
 
-`410 Gone` : The requested ressource is no longer available.
+`422 UNPROCESSABLE ENTRY` : No authentication-key given!
 
 `500 Internal Server Error` : The server can't process the request due to an internal error.
 
@@ -205,9 +205,13 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 
 ### Error Responses
 
-`403 Forbidden` : The requestor does not have the required rights to access the ressource.
+`400 Bad Request`: The server can not process the request.
+
+`401 Unauthorized` : The given credentials in the HTTP header are not correct.
 
 `404 Not Found` : The requested ressource can not be located. 
+
+`410 Gone` : The application is expired.
 
 `500 Internal Server Error` : The server can't process the request due to an internal error.
 
@@ -434,7 +438,9 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 
 ### Error Responses
 
-`403 Forbidden` : The requestor does not have the required rights to access the ressource.
+`400 Bad Request`: The server can not process the request.
+
+`401 Unauthorized` : The given credentials in the HTTP body are not correct.
 
 `404 Not Found` : The requested ressource can not be located. 
 
