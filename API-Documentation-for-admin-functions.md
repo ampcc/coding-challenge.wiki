@@ -536,7 +536,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 **Example** : t.b.d.
 ```json
 {
-    
+"content":"+----SUMMARY----+------------+---------------+-------+-------+--------+--------------+\n| Descriptor    | Linter     | Mode          | Files | Fixed | Errors | Elapsed time |\n+---------------+------------+---------------+-------+-------+--------+--------------+\n| ✅ ACTION     | actionlint | list_of_files |     1 |       |      0 |        1.47s |\n| ✅ COPYPASTE  | jscpd      | project       |   n/a |       |      0 |        1.05s |\n| ✅ PYTHON     | bandit     | list_of_files |     1 |       |      0 |         1.3s |\n| ◬ PYTHON      | black      | list_of_files |     1 |       |      1 |        0.79s |\n| ✅ PYTHON     | flake8     | list_of_files |     1 |       |      0 |        0.56s |\n| ✅ PYTHON     | isort      | list_of_files |     1 |       |      0 |        0.14s |\n| ✅ PYTHON     | mypy       | list_of_files |     1 |       |      0 |        1.54s |\n| ✅ PYTHON     | pylint     | list_of_files |     1 |       |      0 |        1.58s |\n| ❌ PYTHON     | pyright    | list_of_files |     1 |       |      1 |        5.63s |\n| ✅ PYTHON     | ruff       | list_of_files |     1 |       |      0 |        0.03s |\n| ✅ REPOSITORY | checkov    | project       |   n/a |       |      0 |       12.97s |\n| ❌ REPOSITORY | devskim    | project       |   n/a |       |     90 |        1.82s |\n| ✅ REPOSITORY | dustilock  | project       |   n/a |       |      0 |        0.02s |\n| ✅ REPOSITORY | gitleaks   | project       |   n/a |       |      0 |        0.14s |\n| ✅ REPOSITORY | git_diff   | project       |   n/a |       |      0 |         0.0s |\n| ✅ REPOSITORY | secretlint | project       |   n/a |       |      0 |        1.21s |\n| ✅ REPOSITORY | syft       | project       |   n/a |       |      0 |        0.17s |\n| ✅ REPOSITORY | trivy      | project       |   n/a |       |      0 |         6.0s |\n| ❌ SPELL      | cspell     | list_of_files |     3 |       |      4 |        3.44s |\n| ✅ SPELL      | misspell   | list_of_files |     2 |       |      0 |        0.04s |\n| ◬ YAML        | prettier   | list_of_files |     1 |       |      1 |         0.4s |\n| ✅ YAML       | v8r        | list_of_files |     1 |       |      0 |        2.04s |\n| ❌ YAML       | yamllint   | list_of_files |     1 |       |      1 |         0.2s |\n+---------------+------------+---------------+-------+-------+--------+--------------+"
 }
 ```
 
@@ -544,7 +544,9 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 
 ### Error Responses
 
-`403 Forbidden` : The requestor does not have the required rights to access the ressource.
+`400 Bad Request` : Can not find the repo
+
+`401 Unauthorized` : The requestor does not have the required rights to access the ressource.
 
 `404 Not Found` : The requested ressource can not be located. 
 
