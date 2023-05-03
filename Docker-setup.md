@@ -17,7 +17,7 @@ For now there are no scripts to do this step automatically. If you want to stop/
 <br>
 (You may need to delete a previously container, if you want to build and run a new image)
 
-## Starting the container with docker-compose
+## Handling the container with docker-compose
 If you want to start both container, you can use the docker-compose.yml file in the root directory. This file starts both container parallel, so the developer doesn't have to to that manually.
 - To run the file, type the command `docker compose up` in the root directory. 
 - To stop both container, type `docker compose down` in the root directory.
