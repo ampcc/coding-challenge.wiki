@@ -344,7 +344,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 
 **Description** : Method to upload one challenge.
 
-**URL** : `/api/application/uploadChallenge`
+**URL** : `/api/application/submitChallenge`
 
 **Method** : `POST`
 
