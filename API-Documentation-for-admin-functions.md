@@ -542,6 +542,40 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 }
 ```
 
+This should be parsed as following:
+
+```
+
++----SUMMARY----+------------+---------------+-------+-------+--------+--------------+
+| Descriptor    | Linter     | Mode          | Files | Fixed | Errors | Elapsed time |
++---------------+------------+---------------+-------+-------+--------+--------------+
+| ✅ ACTION     | actionlint | list_of_files |     1 |       |      0 |        1.47s |
+| ✅ COPYPASTE  | jscpd      | project       |   n/a |       |      0 |        1.05s |
+| ✅ PYTHON     | bandit     | list_of_files |     1 |       |      0 |         1.3s |
+| ❌ PYTHON     | black      | list_of_files |     1 |       |      1 |        0.79s |
+| ✅ PYTHON     | flake8     | list_of_files |     1 |       |      0 |        0.56s |
+| ✅ PYTHON     | isort      | list_of_files |     1 |       |      0 |        0.14s |
+| ✅ PYTHON     | mypy       | list_of_files |     1 |       |      0 |        1.54s |
+| ✅ PYTHON     | pylint     | list_of_files |     1 |       |      0 |        1.58s |
+| ❌ PYTHON     | pyright    | list_of_files |     1 |       |      1 |        5.63s |
+| ✅ PYTHON     | ruff       | list_of_files |     1 |       |      0 |        0.03s |
+| ✅ REPOSITORY | checkov    | project       |   n/a |       |      0 |       12.97s |
+| ❌ REPOSITORY | devskim    | project       |   n/a |       |     90 |        1.82s |
+| ✅ REPOSITORY | dustilock  | project       |   n/a |       |      0 |        0.02s |
+| ✅ REPOSITORY | gitleaks   | project       |   n/a |       |      0 |        0.14s |
+| ✅ REPOSITORY | git_diff   | project       |   n/a |       |      0 |         0.0s |
+| ✅ REPOSITORY | secretlint | project       |   n/a |       |      0 |        1.21s |
+| ✅ REPOSITORY | syft       | project       |   n/a |       |      0 |        0.17s |
+| ✅ REPOSITORY | trivy      | project       |   n/a |       |      0 |         6.0s |
+| ❌ SPELL      | cspell     | list_of_files |     3 |       |      4 |        3.44s |
+| ✅ SPELL      | misspell   | list_of_files |     2 |       |      0 |        0.04s |
+| ❌ YAML       | prettier   | list_of_files |     1 |       |      1 |         0.4s |
+| ✅ YAML       | v8r        | list_of_files |     1 |       |      0 |        2.04s |
+| ❌ YAML       | yamllint   | list_of_files |     1 |       |      1 |         0.2s |
++---------------+------------+---------------+-------+-------+--------+--------------+
+
+```
+
 <br>
 
 ### Error Responses
