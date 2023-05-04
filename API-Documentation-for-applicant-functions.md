@@ -356,7 +356,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 
 Note: Parameters that are not required can be skipped. If so, the specific parameter must not occur in the passed path!
 
-Besides the Authorization parameter, the following value has to be set in the HTTP-Header in this specific request:
+Besides the Authorization parameter, the following value has to be set in the HTTP-Header in this specific request aditionally:
 ```json
 "ContentDisposition": "attatchment; filename=file.zip"
 ```
