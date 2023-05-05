@@ -17,13 +17,13 @@
 [ Challenge Functions ](#challengeFunctions)
 
 17. [ Get Challenge ](#getChallenge)
-18. [ Upload Challenge ](#uploadChallenge)
+18. [ Upload Solution ](#uploadSolution)
 
 <br>
 <br>
 
 <a name="generalErrorResponse"></a>
-# ⚠︎ GeneralErrorResponse
+# ❗ GeneralErrorResponse
 
 **Description** : Besides the status code, it is possible to return a error-message to describe the specific error:
 
@@ -338,12 +338,12 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 <br>
 <br>
 
-<a name="uploadChallenge"></a>
-## 18. Upload Challenge
+<a name="uploadSolution"></a>
+## 18. Upload Solution
 
-**Description** : Method to upload one challenge.
+**Description** : Method to upload one Solution to a given challenge.
 
-**URL** : `/api/application/uploadChallenge`
+**URL** : `/api/application/uploadSolution`
 
 **Method** : `POST`
 
