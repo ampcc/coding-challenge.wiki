@@ -29,7 +29,7 @@
 <br>
 
 <a name="generalErrorResponse"></a>
-# ⚠︎ GeneralErrorResponse
+# ❗ GeneralErrorResponse
 
 **Description** : Besides the status code, it is possible to return a error-message to describe the specific error:
 
