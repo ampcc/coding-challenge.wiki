@@ -396,4 +396,6 @@ The following object should be passed in the HTTP-Body:
 
 `404 Not Found` : The requested ressource can not be located. 
 
+`406 Not Acceptable` : The data does not match the required structure inside of the zipfile.
+
 `500 Internal Server Error` : The server can't process the request due to an internal error.>
