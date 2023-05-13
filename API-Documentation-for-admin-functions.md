@@ -50,7 +50,7 @@
 
 **Description** : Method to authenticate admin-credentials.
 
-**URL** : `/api/admin/login`
+**URL** : `/api/admin/login/`
 
 **Method** : `POST`
 
@@ -105,7 +105,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 
 **Description** : Method to change the password of the currently logged in admin user. **Note: In the current implementation the backend does not check if the new password meets any requirements!**
 
-**URL** : `/api/admin/changePassword`
+**URL** : `/api/admin/changePassword/`
 
 **Method** : `PUT`
 
@@ -306,7 +306,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 
 **Description** : Method to create one application. The applicationKey shall later be part of the tmp-link to start or resume the coding-challenge.
 
-**URL** : `/api/admin/applications`
+**URL** : `/api/admin/applications/`
 
 **Method** : `POST`
 
@@ -660,7 +660,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 
 **Description** : Method to get all challenge objects.
 
-**URL** : `/api/admin/challenges`
+**URL** : `/api/admin/challenges/`
 
 **Method** : `GET`
 
@@ -736,7 +736,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 
 **Description** : Method to create a challenge object. The challengeId is a consecutive number and will be part of the returned object. 
 
-**URL** : `/api/admin/challenges`
+**URL** : `/api/admin/challenges/`
 
 **Method** : `POST`
 
