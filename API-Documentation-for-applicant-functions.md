@@ -112,7 +112,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 
 **Description** : Method to login with a passphrase. If the timeframe to complete the challenge is reached, the `410 Gone` response will be sent.
 
-**URL** : `/api/application/loginWithPassphrase`
+**URL** : `/api/application/loginWithPassphrase/`
 
 **Method** : `GET`
 
@@ -166,7 +166,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 
 **Description** : Method to start a challenge. This interface should only be called once. It initializes the coding challenge for the specific application.
 
-**URL** : `/api/application/startChallenge`
+**URL** : `/api/application/startChallenge/`
 
 **Method** : `GET`
 
@@ -228,7 +228,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 
 **Description** : Method to get applicant-relevant application details.
 
-**URL** : `/api/application/getApplicationStatus`
+**URL** : `/api/application/getApplicationStatus/`
 
 **Method** : `GET`
 
@@ -290,7 +290,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 
 **Description** : Method to get one challenge object.
 
-**URL** : `/api/application/challenges`
+**URL** : `/api/application/challenges/`
 
 **Method** : `GET`
 
@@ -343,7 +343,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 
 **Description** : Method to upload one Solution to a given challenge.
 
-**URL** : `/api/application/uploadSolution`
+**URL** : `/api/application/uploadSolution/`
 
 **Method** : `POST`
 
