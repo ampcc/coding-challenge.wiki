@@ -533,50 +533,32 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 
 **Code** : `200 OK`
 
-**Content** : The API returns a result object.
+**Content** : The API returns an array with the rows of the linter result.
 
-**Example** : t.b.d.
+**Example** : 
 ```json
 {
 "repoUrl": "https://github.com/ampcc/A0000123_5",
-"content": "+----SUMMARY----+------------+---------------+-------+-------+--------+--------------+\n| Descriptor    | Linter     | Mode          | Files | Fixed | Errors | Elapsed time |\n+---------------+------------+---------------+-------+-------+--------+--------------+\n| ✅ ACTION     | actionlint | list_of_files |     1 |       |      0 |        1.47s |\n| ✅ COPYPASTE  | jscpd      | project       |   n/a |       |      0 |        1.05s |\n| ✅ PYTHON     | bandit     | list_of_files |     1 |       |      0 |         1.3s |\n| ◬ PYTHON      | black      | list_of_files |     1 |       |      1 |        0.79s |\n| ✅ PYTHON     | flake8     | list_of_files |     1 |       |      0 |        0.56s |\n| ✅ PYTHON     | isort      | list_of_files |     1 |       |      0 |        0.14s |\n| ✅ PYTHON     | mypy       | list_of_files |     1 |       |      0 |        1.54s |\n| ✅ PYTHON     | pylint     | list_of_files |     1 |       |      0 |        1.58s |\n| ❌ PYTHON     | pyright    | list_of_files |     1 |       |      1 |        5.63s |\n| ✅ PYTHON     | ruff       | list_of_files |     1 |       |      0 |        0.03s |\n| ✅ REPOSITORY | checkov    | project       |   n/a |       |      0 |       12.97s |\n| ❌ REPOSITORY | devskim    | project       |   n/a |       |     90 |        1.82s |\n| ✅ REPOSITORY | dustilock  | project       |   n/a |       |      0 |        0.02s |\n| ✅ REPOSITORY | gitleaks   | project       |   n/a |       |      0 |        0.14s |\n| ✅ REPOSITORY | git_diff   | project       |   n/a |       |      0 |         0.0s |\n| ✅ REPOSITORY | secretlint | project       |   n/a |       |      0 |        1.21s |\n| ✅ REPOSITORY | syft       | project       |   n/a |       |      0 |        0.17s |\n| ✅ REPOSITORY | trivy      | project       |   n/a |       |      0 |         6.0s |\n| ❌ SPELL      | cspell     | list_of_files |     3 |       |      4 |        3.44s |\n| ✅ SPELL      | misspell   | list_of_files |     2 |       |      0 |        0.04s |\n| ◬ YAML        | prettier   | list_of_files |     1 |       |      1 |         0.4s |\n| ✅ YAML       | v8r        | list_of_files |     1 |       |      0 |        2.04s |\n| ❌ YAML       | yamllint   | list_of_files |     1 |       |      1 |         0.2s |\n+---------------+------------+---------------+-------+-------+--------+--------------+"
-}
-```
-
-This should be parsed as following:
-
-```
-
-+----SUMMARY----+------------+---------------+-------+-------+--------+--------------+
-| Descriptor    | Linter     | Mode          | Files | Fixed | Errors | Elapsed time |
-+---------------+------------+---------------+-------+-------+--------+--------------+
-| ✅ ACTION     | actionlint | list_of_files |     1 |       |      0 |        1.47s |
-| ✅ COPYPASTE  | jscpd      | project       |   n/a |       |      0 |        1.05s |
-| ✅ PYTHON     | bandit     | list_of_files |     1 |       |      0 |         1.3s |
-| ❌ PYTHON     | black      | list_of_files |     1 |       |      1 |        0.79s |
-| ✅ PYTHON     | flake8     | list_of_files |     1 |       |      0 |        0.56s |
-| ✅ PYTHON     | isort      | list_of_files |     1 |       |      0 |        0.14s |
-| ✅ PYTHON     | mypy       | list_of_files |     1 |       |      0 |        1.54s |
-| ✅ PYTHON     | pylint     | list_of_files |     1 |       |      0 |        1.58s |
-| ❌ PYTHON     | pyright    | list_of_files |     1 |       |      1 |        5.63s |
-| ✅ PYTHON     | ruff       | list_of_files |     1 |       |      0 |        0.03s |
-| ✅ REPOSITORY | checkov    | project       |   n/a |       |      0 |       12.97s |
-| ❌ REPOSITORY | devskim    | project       |   n/a |       |     90 |        1.82s |
-| ✅ REPOSITORY | dustilock  | project       |   n/a |       |      0 |        0.02s |
-| ✅ REPOSITORY | gitleaks   | project       |   n/a |       |      0 |        0.14s |
-| ✅ REPOSITORY | git_diff   | project       |   n/a |       |      0 |         0.0s |
-| ✅ REPOSITORY | secretlint | project       |   n/a |       |      0 |        1.21s |
-| ✅ REPOSITORY | syft       | project       |   n/a |       |      0 |        0.17s |
-| ✅ REPOSITORY | trivy      | project       |   n/a |       |      0 |         6.0s |
-| ❌ SPELL      | cspell     | list_of_files |     3 |       |      4 |        3.44s |
-| ✅ SPELL      | misspell   | list_of_files |     2 |       |      0 |        0.04s |
-| ❌ YAML       | prettier   | list_of_files |     1 |       |      1 |         0.4s |
-| ✅ YAML       | v8r        | list_of_files |     1 |       |      0 |        2.04s |
-| ❌ YAML       | yamllint   | list_of_files |     1 |       |      1 |         0.2s |
-+---------------+------------+---------------+-------+-------+--------+--------------+
+"content": [
+    ['Descriptor', 'Linter', 'Mode', 'Files', 'Fixed', 'Errors', 'Elapsed time'],
+    ['✓ ACTION', 'actionlint', 'list_of_files', '1', '', '0', '0.02s'],
+    ['✓ COPYPASTE', 'jscpd', 'project', 'n/a', '', '0', '0.93s'],
+    ['✓ REPOSITORY', 'checkov', 'project', 'n/a', '', '0', '12.79s'],
+    ['✓ REPOSITORY', 'devskim', 'project', 'n/a', '', '0', '0.65s'],
+    ['✓ REPOSITORY', 'dustilock', 'project', 'n/a', '', '0', '0.02s'],
+    ['✓ REPOSITORY', 'gitleaks', 'project', 'n/a', '', '0', '0.11s'],
+    ['✓ REPOSITORY', 'git_diff', 'project', 'n/a', '', '0', '0.01s'],
+    ['✓ REPOSITORY', 'secretlint', 'project', 'n/a', '', '0', '0.65s'],
+    ['✓ REPOSITORY', 'syft', 'project', 'n/a', '', '0', '0.43s'],
+    ['✓ REPOSITORY', 'trivy', 'project', 'n/a', '', '0', '3.41s'],
+    ['✕ SPELL', 'cspell', 'list_of_files', '2', '', '2', '2.85s'],
+    ['✓ SPELL', 'misspell', 'list_of_files', '1', '', '0', '0.04s'],
+    ['? YAML', 'prettier', 'list_of_files', '1', '', '1', '0.42s'],
+    ['✓ YAML', 'v8r', 'list_of_files', '1', '', '0', '3.14s'],
+    ['✕ YAML', 'yamllint', 'list_of_files', '1', '', '1', '0.22s']
+]
 
 ```
-
 <br>
 
 ### Error Responses
