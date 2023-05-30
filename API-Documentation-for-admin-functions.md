@@ -539,23 +539,23 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 ```json
 {
 "repoUrl": "https://github.com/ampcc/A0000123_5",
-"content": [
-    ['Descriptor', 'Linter', 'Mode', 'Files', 'Fixed', 'Errors', 'Elapsed time'],
-    ['✓ ACTION', 'actionlint', 'list_of_files', '1', '', '0', '0.02s'],
-    ['✓ COPYPASTE', 'jscpd', 'project', 'n/a', '', '0', '0.93s'],
-    ['✓ REPOSITORY', 'checkov', 'project', 'n/a', '', '0', '12.79s'],
-    ['✓ REPOSITORY', 'devskim', 'project', 'n/a', '', '0', '0.65s'],
-    ['✓ REPOSITORY', 'dustilock', 'project', 'n/a', '', '0', '0.02s'],
-    ['✓ REPOSITORY', 'gitleaks', 'project', 'n/a', '', '0', '0.11s'],
-    ['✓ REPOSITORY', 'git_diff', 'project', 'n/a', '', '0', '0.01s'],
-    ['✓ REPOSITORY', 'secretlint', 'project', 'n/a', '', '0', '0.65s'],
-    ['✓ REPOSITORY', 'syft', 'project', 'n/a', '', '0', '0.43s'],
-    ['✓ REPOSITORY', 'trivy', 'project', 'n/a', '', '0', '3.41s'],
-    ['✕ SPELL', 'cspell', 'list_of_files', '2', '', '2', '2.85s'],
-    ['✓ SPELL', 'misspell', 'list_of_files', '1', '', '0', '0.04s'],
-    ['? YAML', 'prettier', 'list_of_files', '1', '', '1', '0.42s'],
-    ['✓ YAML', 'v8r', 'list_of_files', '1', '', '0', '3.14s'],
-    ['✕ YAML', 'yamllint', 'list_of_files', '1', '', '1', '0.22s']
+"content":[
+    ["Descriptor", "Linter", "Mode", "Files", "Fixed", "Errors", "Elapsed time"],
+    ["✓ ACTION", "actionlint", "list_of_files", "1", "", "0", "0.02s"],
+    ["✓ COPYPASTE", "jscpd", "project", "n/a", "", "0", "0.93s"],
+    ["✓ REPOSITORY", "checkov", "project", "n/a", "", "0", "12.79s"],
+    ["✓ REPOSITORY", "devskim", "project", "n/a", "", "0", "0.65s"],
+    ["✓ REPOSITORY", "dustilock", "project", "n/a", "", "0", "0.02s"],
+    ["✓ REPOSITORY", "gitleaks", "project", "n/a", "", "0", "0.11s"],
+    ["✓ REPOSITORY", "git_diff", "project", "n/a", "", "0", "0.01s"],
+    ["✓ REPOSITORY", "secretlint", "project", "n/a", "", "0", "0.65s"],
+    ["✓ REPOSITORY", "syft", "project", "n/a", "", "0", "0.43s"],
+    ["✓ REPOSITORY", "trivy", "project", "n/a", "", "0", "3.41s"],
+    ["✕ SPELL", "cspell", "list_of_files", "2", "", "2", "2.85s"],
+    ["✓ SPELL", "misspell", "list_of_files", "1", "", "0", "0.04s"],
+    ["? YAML", "prettier", "list_of_files", "1", "", "1", "0.42s"],
+    ["✓ YAML", "v8r", "list_of_files", "1", "", "0", "3.14s"],
+    ["✕ YAML", "yamllint", "list_of_files", "1", "", "1", "0.22s"]
 ]
 
 ```
