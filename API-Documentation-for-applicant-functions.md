@@ -358,7 +358,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 
 Besides the Authorization parameter, the following value has to be set in the HTTP-Header in this specific request aditionally:
 ```json
-"Content-Disposition": "attatchment; filename=file.zip"
+"Content-Disposition": "attatchment; filename=file.zip",
 "OperatingSystem": "macOs",
 "ProgrammingLanguage": "Python"
 ```
