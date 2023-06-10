@@ -98,7 +98,7 @@ Note: Parameters that are not required can be skipped. If so, the specific param
 
 `404 Not Found` : The requested ressource can not be located.
 
-`406 Gone` : The requested application has expired or is already archived.
+`410 Gone` : The requested application has expired or is already archived.
 
 `422 Unprocessable Entry` : No authentication-key given!
 
