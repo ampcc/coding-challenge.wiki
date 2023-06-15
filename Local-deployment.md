@@ -21,3 +21,11 @@ If, for whatever reason, you want to start the container separately, you'll need
 The frontend container on the other hand can be started with almost no downsides.\
 \
 If you only want to work on the backend and also don't want to use docker-compose, you will need to change the settings.py file too. On top of that, you will need to [setup a virtual environment](https://github.com/ampcc/coding-challenge/wiki/Virual-Environment-Setup) in order maintain compability.
+
+## **Troubleshooting**
+_My Docker Desktop won't start under Windows!_\
+Docker under Windows needs the Linux subsystem to be updated. Besides that, you need to run Docker Desktop as admin.\
+\
+_Building a new container does not build an updated container after i made changes!_\
+Due to the container mounting their source code as volumes, all changes should be inside the container right away. If, for whatever reason, you have changes that don't get transfered, you'll need to delete the current container with `docker compose down`. Then you'll need to delete the old images either with the Docker Desktop GUI or the terminal commands.\
+Now docker builds completely new container.
