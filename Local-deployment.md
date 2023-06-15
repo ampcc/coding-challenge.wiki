@@ -5,7 +5,7 @@ You will need to have docker installed on your machine in order to run the conta
 When you are on **Windows** or **MacOS**, you only can install **Docker Desktop**. This will install the **Docker Engine**, a Linux VM, in which the container are executed, and a GUI.\
 When you are on **Linux**, you can either install the **Docker Engine** directly or the whole **Docker Desktop**. Which one you want to use is up to you.
 
-## Options for local deployment**
+## **Options for local deployment**
 docker-compose is used to deploy the project.\
 To start the container, use `docker compose up` in the root directory.\
 To stop the container, use `docker compose down`.\
